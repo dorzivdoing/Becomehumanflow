@@ -425,17 +425,22 @@ function ViewContact({ t }) {
     if (Object.keys(errs).length > 0) return;
     setSending(true);
     setSendError(null);
-    const res = await base44.functions.invoke('sendContactEmail', {
-      name: form.name,
-      email: form.email,
-      phone: form.phone,
-      message: form.message,
-    });
-    setSending(false);
-    if (res.data?.success) {
-      setSent(true);
-    } else {
-      setSendError(res.data?.error || 'שגיאה בשליחה, נסה שוב');
+    try {
+      const res = await base44.functions.invoke('sendContactEmail', {
+        name: form.name,
+        email: form.email,
+        phone: form.phone,
+        message: form.message,
+      });
+      if (res.data?.success) {
+        setSent(true);
+      } else {
+        setSendError(res.data?.error || 'שגיאה בשליחה, נסה שוב');
+      }
+    } catch (err) {
+      setSendError(err?.response?.data?.error || 'שגיאה בשליחה, נסה שוב');
+    } finally {
+      setSending(false);
     }
   };
 
