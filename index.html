@@ -17,10 +17,10 @@
       --bg: #F0EDE6;
       --white: #FAF8F4;
       --green: #2C2B28;
-      --sage: #6B7B5E;
+      --sage: #566748;
       --text: #2C2B28;
       --textMid: #4A4740;
-      --textLight: #7A7468;
+      --textLight: #625C50;
       --border: rgba(107,123,94,0.2);
       --warm: #4A6E7A;
       --navy: #2C2B28;
@@ -102,7 +102,7 @@
     .challenge-daily { font-size:15px; color:var(--text); line-height:1.75; font-family:'Assistant',sans-serif; margin:0; }
     /* CTA BOX */
     .cta-box { background:var(--white); border-radius:16px; padding:36px 28px; text-align:center; margin-top:32px; border:1px solid rgba(43,42,39,0.08); }
-    .cta-box p { font-size:15px; color:var(--textMid); line-height:1.9; margin:0 0 24px; font-family:'Assistant',sans-serif; }
+    .cta-box p { font-size:15px; color:var(--textMid); line-height:1.75; margin:0 0 24px; font-family:'Assistant',sans-serif; }
     .btn-cta { background:var(--sage); color:var(--white); border:none; border-radius:10px; padding:14px 36px; font-size:16px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; transition:all 0.4s; }
     .btn-cta:hover { opacity:0.9; transform:translateY(-1px); }
     /* FAQ */
@@ -113,6 +113,10 @@
     .faq-item.open .faq-icon { transform:rotate(45deg); }
     .faq-answer { max-height:0; overflow:hidden; transition:max-height 0.7s cubic-bezier(0.25,1,0.5,1); }
     .faq-item.open .faq-answer { max-height:1000px; }
+    .examples-list { list-style:none; margin:0 0 40px; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px; }
+    .examples-list li { position:relative; padding-inline-start:18px; font-size:15px; line-height:1.55; color:var(--textMid); font-family:'Assistant',sans-serif; }
+    .examples-list li::before { content:''; position:absolute; inset-inline-start:0; top:0.62em; width:6px; height:6px; border-radius:50%; background:var(--sage); }
+    .para-gap { display:block; height:8px; }
     .faq-answer p { padding:0 24px 24px; color:#2D3748; font-size:15px; line-height:1.7; margin:0; font-family:'Assistant',sans-serif; white-space:pre-line; }
     /* WRITINGS */
     .writings-bg { position:relative; overflow:hidden; padding:24px 40px 80px; }
@@ -202,9 +206,16 @@
     }
     @keyframes spin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
     .spin{animation:spin 0.8s linear infinite;}
+
+    .skip-link { position:absolute; top:-60px; inset-inline-start:12px; background:var(--green); color:var(--white); padding:10px 16px; border-radius:8px; z-index:10000; font-family:'Assistant',sans-serif; font-size:15px; text-decoration:none; }
+    .skip-link:focus { top:12px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline:3px solid var(--warm); outline-offset:3px; }
+    #mainContent:focus { outline:none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; } }
   </style>
 </head>
 <body>
+<a href="#mainContent" class="skip-link" id="skipLink" onclick="var m=document.getElementById('mainContent');if(m){m.setAttribute('tabindex','-1');m.focus();}return false;">דלג לתוכן הראשי</a>
 
 <!-- NAV -->
 <nav>
@@ -223,7 +234,7 @@
 <div class="mobile-menu" id="mobileMenu"></div>
 
 <main id="mainContent">
-<!-- VIEW 0: HOME | updated 2026-12-07 21:50 -->
+<!-- VIEW 0: HOME | updated 2026-12-09 20:55 -->
 <div class="view active" id="view-0" style="background:url('https://raw.githubusercontent.com/dorzivdoing/Becomehumanflow/main/background1.png') center center / cover no-repeat; display:flex; flex-direction:column; min-height:100vh;">
   <div class="hero-bg">
     <div class="hero-centered" id="heroGrid" style="position:relative;z-index:1;padding-top:16px;display:flex;flex-direction:column;align-items:center;width:100%">
@@ -449,6 +460,9 @@ const content = {
       title:'למי מתאימה פסיכותרפיה בגישת ביוסינתזה?',
       intro1:'פסיכותרפיה בגישת ביוסינתזה מציעה תהליך חוויתי שבו, מעבר לשיח ובתוכו, נתייחס למה שמתרחש בגוף - מחשבות, תחושות, רגשות, זיכרונות, דימויים ועוד. אלה ישמשו שותפים בתהליך של בירור, עיבוד, וויסות וחיבור. היא מעודדת קשר אנושי שנרקם בקשיבוּת ומתבסס בו אמון. בתהליך יש קשב למתרחש בגוף ובמרחב המשותף ולרצונות העמוקים והמהותיים שנובעים בו, ותנועה בכיוונים הפתוחים מאפשרת להתקדם במקומות שהמילים לבדן לפעמים אינן יכולות להגיע אליהם.',
       intro2:'הטיפול מתאים לכל מי שמרגיש שתופעות רגשיות, מנטליות או פיזיות שונות מופיעות אצלו בעקבות חוויות קשות ואירועי חיים. בין אם מדובר באירוע חד-פעמי חריף או בהתמודדות מתמשכת; בין אם זה קרה בשלב מוקדם או מאוחר בחיים; ובין אם הסיבה לתחושות האלו ידועה וברורה לך לחלוטין או שנותרה עמומה, מבלבלת ולא מוסברת.',
+      howTitle:'איך זה עובד?',
+      examplesLabel:'למשל:',
+      examplesList:['חרדה שלא נרגעת, גם כשאין סיבה ברורה','עייפות שלא עוברת, או תחושה של חוסר חיוּת','כאב או מתח בגוף בלי הסבר רפואי ברור','קושי להתאושש מאובדן או מפרידה','תחושה של התנתקות, ריקנות או ״אני לא כאן״','קושי להיות בקשר בלי להיעלם בו','קושי לישון, להירגע או לנשום עמוק','חוויה קשה מהעבר שממשיכה להופיע בהווה','אחרי תאונה, פציעה או מחלה: תחושה שהגוף כבר לא מוכר או בטוח','שינוי גדול בחיים (פרידה, מעבר, הורות, מחלה) שמערער את הקרקע','תחושת תקיעות: ברור שמשהו צריך להשתנות, ולא ברור מאיפה להתחיל','קושי להרגיש כעס, שמחה או כל רגש בכלל'],
       challengesTitle:'',
       challengesSub:'אתגרים ונושאים להם ניתן לתת מענה בתהליך:',
       dailyLabel:'איך זה יכול להחוות ביום יום?*',
@@ -479,7 +493,7 @@ const content = {
         {q:'איך נראה מפגש טיפולי בקליניקה באופן מעשי?',a:'למפגש אין פרוטוקול נוקשה. בשיח ובהקשבה אפשר לגשת לנושאים איתם הגעת באותו היום, או להמשיך ולהעמיק בנושא שנגענו בו לאורך זמן. מתוך השיח ודרך גישת הביוסינתזה – נברר, נחקור, נשאל, נבדוק, נתנסה ונגלה מה מבקש את תשומת הלב שלך.\n\nבהתאם לכך, נפגוש יחד שאלות פתוחות, פחדים עתיקים, גילויים מרגשים, דפוסים שמשתחזרים, כאבים שעוד כואבים וכאלו שהחלימו, לצד תנועות מעניינות וחדשות. אנו מתקדמים בקצב שמתאים למערכת שלך, מבלי לייצר הצפה או דחיפה מעבר לגבולות היכולת שלך. אנחנו לא פורצים הגנות.'},
         {q:'כמה זמן נמשך הטיפול ומה ההבדל בין תהליך קצר לתהליך ארוך?',a:'משך התהליך נגזר ישירות מהבקשה ומהמטרות איתן הגעת, ואנו מתאמים ציפיות סביבו כבר במפגשים הראשונים:\n\nתהליך ממוקד וקצר מועד (עד חצי שנה): מתאים בדרך כלל סביב התמודדות עם משבר נקודתי, שינוי פתאומי או צומת חיים ספציפי. המיקוד הוא ברכישת כלים סומטיים מעשיים לוויסות, ביסוס עוגנים והחזרת תחושת קרקוע וביטחון.\n\nתהליך מעמיק וארוך טווח (שנה ומעלה): מתאים כאשר הבקשה נוגעת בדפוסים כרוניים מתמשכים, אירועים דרמטיים שהותירו חותם משמעותי, טראומה מורכבת, קשיים עמוקים במערכות יחסים, או רצון עמוק בחקירה עצמית.\n\nהתהליך מסתיים לבקשתך וכשיש תחושת מוכנות, ותמיד מתוך חשיבה ושיח משותפים.'},
         {q:'מה קורה במפגש הראשון?',a:'המפגש הראשון מוקדש להיכרות ראשונית. זוהי הזמנה עבורך להביא את הסיפור שלך, להעלות שאלות וחששות ולשתף באתגרים שהובילו אותך לפנות לטיפול. עבורי זו הזדמנות להכיר ולהקשיב לעולם שלך, להציע הצעות ולבחון יחד איתך האם הגישה הטיפולית מתאימה לך.\n\nאין שום מחויבות להמשך תהליך בעצם ההגעה למפגש זה, אך אני מציע להתייחס לארבעת המפגשים הראשונים כמהלך המיועד ליצירת קשר ראשוני, תחילת ביסוס אמון ובדיקת התאמה הדדית.'},
-        {q:'מה משך המפגש, באיזו תדירות נפגשים ומהי מדיניות הביטולים?',a:'מפגש נמשך כשעה ומתקיים אחת לשבוע.\n\nאפשר לבטל או לדחות מפגש ללא עלות עד 24 שעות לפני מועדו. ביטול בפחות מ-24 שעות לפני המפגש מחויב בתשלום.\n\nלפני תחילת התהליך אפשר לקיים <a href="#contact" onclick="showView(6);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">שיחת הכרות קצרה ללא עלות</a>.'},
+        {q:'מה משך המפגש, התדירות ומדיניות הביטולים?',a:'מפגש נמשך כשעה ומתקיים אחת לשבוע.\n\nאפשר לבטל או לדחות מפגש ללא עלות עד 24 שעות לפני מועדו. ביטול בפחות מ-24 שעות לפני המפגש מחויב בתשלום.\n\nלפני תחילת התהליך אפשר לקיים <a href="#contact" onclick="showView(6);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">שיחת הכרות קצרה ללא עלות</a>.'},
         {q:'מהי גישת ביוסינתזה (Biosynthesis) והאם היא מוכרת מבחינה מקצועית?',a:'ביוסינתזה היא גישה ותיקה ומוכרת של פסיכותרפיה גופנית-אנליטית, שנוסדה לפני למעלה מ-45 שנים על ידי דייוויד בואדלה. משמעות השם היא אינטגרציה של חיים והיא מבוססת על יצירת חיבור מחודש ואיזון בין שלושת ממדי הקיום היסודיים שלנו: הקיום הגופני, החוויה הפסיכולוגית והמהות הרוחנית.\n\nהגישה נשענת על תפיסות מתחומי הנוירוביולוגיה והאמבריולוגיה (התפתחות העובר). היא מוכרת באופן רשמי על ידי האיגוד האירופי לפסיכותרפיה (EAP) והאיגוד האירופי לפסיכותרפיה גופנית (EABP). למדתי בישראל בביה״ס לפסיכותרפיה בגישת הביוסינתזה, והתעודה שלי הוסמכה מטעם המכון הבינלאומי לביוסינתזה בשוויץ (IIBS). העבודה הקלינית שלי מתבצעת תחת הדרכה מקצועית קבועה.'},
         {q:'ראיתי שאתה עוסק גם בטקסי אבל קהילתיים. איך זה קשור לקליניקה הפרטנית?',a:'בני אדם חוו אבל וצער לאורך ההיסטוריה האנושית. כל תרבות מצאה את הדרך שלה להתמודד איתם, ואחת הדרכים הידועות לעשות זאת היא טקסי אבל והתחדשות שהתקיימו בקהילה. הזיקה שלי לעולם זה מרחיבה את המבט בתוך החדר: התהליך הטיפולי מחובר תמיד להקשרים הרחבים של החיים - היסטוריה משפחתית, תרבות ומערכות יחסים שעיצבו אותך. החיבור בין עבודה עם הגוף ובמידת הצורך באמצעות טקס, מאפשר להעניק לצער ולכאב מענה מתאים, שיש בו גם חיבור לכוחות חיים והתחדשות, כפי שעשו בני אדם מאז ומתמיד. <br><br><a href="https://biosynthesis.co.il/blog/%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%a9%d7%91%d7%95-%d7%94%d7%a6%d7%a2%d7%a8-%d7%95%d7%a0%d7%a9%d7%99%d7%9e%d7%aa-%d7%94%d7%97%d7%99%d7%99%d7%9d-%d7%a0%d7%a4%d7%92%d7%a9%d7%99%d7%9d-%d7%9e%d7%aa%d7%97/" target="_blank" rel="noopener noreferrer" style="color:var(--sage);font-weight:600;text-decoration:underline">לקריאת מאמר שנכתב על טקס אבל והקישור לביוסינתזה</a>'},
       ]
@@ -490,7 +504,7 @@ const content = {
       paragraphs:[
         'שלום, אני דור.',
         'הבחירה לעסוק בתחום הגיעה מתוך מחקר ועיבוד אישי ומקצועי עמוק שהחל לפני כ-12 שנים, והוביל אותי לחקור דרכים בהן הגוף והנפש נפגשים וקשורים. לאחר שירות צבאי משמעותי יצאתי למסע של חקירה, התנסות וגילוי.',
-        'מאז 2017 אני מלווה בקליניקה מבוגרים בתהליכי שינוי, התמודדות וצמיחה מתוך משבר, באופן פרטני, פנים אל פנים ואונליין. דרכי המקצועית החלה בעבודה עם יוגה טיפולית (ובהמשך שימשתי גם כעוזר הוראה בהכשרת מטפלים ומורים בתחום). התמחיתי בליווי אנשים החיים עם כאבים כרוניים ומחלות אוטואימוניות, אנשים בשיקום מפגיעות ופציעות, ובוויסות רגשי וגופני.',
+        'מאז 2017 אני מלווה בקליניקה מבוגרים בתהליכי שינוי, התמודדות וצמיחה מתוך משבר, באופן פרטני, פנים אל פנים ואונליין. דרכי המקצועית החלה בעבודה עם יוגה טיפולית (ובהמשך שימשתי גם כעוזר הוראה בהכשרת מטפלים ומורים בתחום). התמחיתי בליווי אנשים החיים עם כאבים כרוניים ומחלות אוטואימוניות, אנשים בשיקום מפגיעות ופציעות, ובוויסות רגשי וגופני. <a href="#who" onclick="goToChallenges();return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">(לרשימת הנושאים שאפשר לתת להם מענה בטיפול)</a>',
         'מ-2022 אני מטפל כפסיכותרפיסט בגישת ביוסינתזה; מוסמך מטעם המכון הבינלאומי בשוויץ (IIBS). התחברתי לביוסינתזה כי היא מתאימה את עצמה לאדם, ולא להפך, ומאפשרת עבודה עמוקה ברבדים שונים - שיח, תנועה, מגע מושכל, דמיון, נשימה, יחסים ועוד. היא מבוססת על יצירת חיבור וקישור בין חלקים שונים בנו, ומאפשרת לנוע מתוך מצוקה אל עבר משאבים טבעיים, חיוניות וחיוּת.',
         'כיום אני עוזר הוראה בבית הספר לביוסינתזה בישראל, ולאחרונה התחלתי את הכשרת המדריכים (Supervisors) בגישה. הטיפול בקליניקה הפרטית מתנהל תחת הדרכה מקצועית קבועה, במסגרת של תהליכים קצרי מועד וממוקדים או תהליכים מעמיקים ארוכי טווח.',
         'העבודה שלי בחדר הטיפולים מחוברת להקשרים הרחבים של החיים. בטיפול אני לוקח בחשבון את הסיפור האישי ואת הקשרי חייך, מתוך הבנה שאנחנו תמיד קשורים לאנשים, לסיפורים ולמקומות שעיצבו אותנו, גם אם אנחנו או הם כבר לא שם. תפיסה זו מלווה אותי גם באופן אישי: בעשור האחרון אני חוקר ובונה את הסיפור המשפחתי של אבותיי, שהגיעו כעולים חדשים ממזרח אירופה, באמצעות איתור מסמכים בארכיונים וגם דרך קונסטלציה משפחתית.',
@@ -537,13 +551,15 @@ const content = {
       sending:'שולח...',send:'שליחה',
       successTitle:'ההודעה נשלחה, תודה!',successSub:'אחזור אליך בהקדם.',
       errRequired:'שדה חובה',errConsent:'יש לאשר את המדיניות כדי לשלוח את הפרטים',errPhone:'מספר טלפון לא תקין',errEmail:'כתובת אימייל לא תקינה',
-      formTitle:'השארת פרטים',
+      startTitle:'איך מתחילים?',
+      startText:'הצעד הראשון הוא שיחת הכרות קצרה וללא עלות. היא נועדה לשמוע מה מביא אותך, לענות על שאלות ולבדוק יחד אם הגישה מתאימה. אם נרגיש שכן, נקבע מפגש ראשון.',
+      formTitle:'להשאיר פרטים ואחזור אליך',
       calendlyTitle:'שיחת הכרות חינמית',
-      waTitle:'משלוח הודעת ווטסאפ',
+      waTitle:'לשלוח אליי הודעת ווטסאפ',
       contactMethodsLabel:'דרכים נוספות לקשר',
       calendlyBtn:'לשריין זמן ביומן',
       waBtn:'לחץ כאן',
-      phoneLabel:'קשר טלפוני',
+      phoneLabel:'לשיחה טלפונית',
       phoneBtn:'התקשרו',
       phoneNumber:'050-845-1920',
       locationLabel:'פרטי מיקום',
@@ -585,6 +601,9 @@ const content = {
       title:'Who Is Biosynthesis Psychotherapy For?',
       intro1:'Psychotherapy in the Biosynthesis approach offers an experiential process in which, beyond conversation and within it, we attend to what is happening in the body - thoughts, sensations, emotions, memories, images, and more. These serve as partners in a process of inquiry, processing, regulation, and connection. It encourages a human relationship woven through attentiveness and grounded in trust. The process includes attention to what happens in the body and in the shared space, and to the deep and essential desires that arise within it; and movement in the open directions allows progress in places that words alone sometimes cannot reach.',
       intro2:'Therapy is suited to anyone who feels that various emotional, mental, or physical phenomena appear in them in the wake of difficult experiences and life events. Whether it is a single acute event or an ongoing struggle; whether it happened early or late in life; and whether the cause of these feelings is known and clear to you or remains vague, confusing, and unexplained.',
+      howTitle:'How Does It Work?',
+      examplesLabel:'For example:',
+      examplesList:['Anxiety that does not settle, even when there is no clear reason','Exhaustion that does not pass, or a sense of low vitality','Pain or tension in the body without a clear medical explanation','Difficulty recovering from loss or separation','A sense of disconnection, emptiness, or “I am not here”','Difficulty being in relationship without disappearing in it','Difficulty sleeping, calming down, or breathing deeply','A hard experience from the past that keeps showing up in the present','After an accident, injury, or illness: a sense that the body is no longer familiar or safe','A big change in life (separation, a move, parenthood, illness) that shakes the ground','Feeling stuck: it is clear that something needs to change, and unclear where to begin','Difficulty feeling anger, joy, or any emotion at all'],
       challengesTitle:'Challenges We Meet in the Clinic',
       challengesSub:'Challenges and topics that can be addressed in this process:',
       dailyLabel:'How can this be experienced day to day?*',
@@ -626,7 +645,7 @@ const content = {
       paragraphs:[
         'Hello, I am Dor.',
         'The choice to work in this field came from deep personal and professional inquiry that began about 12 years ago, and led me to explore the ways in which body and mind meet and are interconnected. Following meaningful military service, I set out on a journey of exploration, experience, and discovery.',
-        'Since 2017, I have been accompanying adults in the clinic through processes of change, coping, and growth from crisis - individually, face to face, and online. My professional path began with work in Yoga Therapy (I later also served as a teaching assistant in practitioner and teacher training in this field). I specialized in accompanying people living with chronic pain and autoimmune conditions, people in rehabilitation from injuries and trauma, and emotional and somatic regulation.',
+        'Since 2017, I have been accompanying adults in the clinic through processes of change, coping, and growth from crisis - individually, face to face, and online. My professional path began with work in Yoga Therapy (I later also served as a teaching assistant in practitioner and teacher training in this field). I specialized in accompanying people living with chronic pain and autoimmune conditions, people in rehabilitation from injuries and trauma, and emotional and somatic regulation. <a href="#who" onclick="goToChallenges();return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">(to the list of topics that can be addressed in therapy)</a>',
         'From 2022, I have been working as a psychotherapist in the Biosynthesis approach, certified by the International Institute in Switzerland (IIBS). I connected to Biosynthesis because it adapts itself to the person, not the other way around, and allows deep work on many levels - dialogue, movement, informed touch, imagination, breath, relationships, and more. It is grounded in creating connection and linkage among different parts of us, and allows movement from distress toward natural resources, vitality, and aliveness.',
         'I am currently a teaching assistant at the School for Biosynthesis in Israel, and have recently begun training as a Supervisor within the approach. My work in the private clinic is conducted under ongoing professional supervision, within the frame of focused short-term processes or deep, long-term ones.',
         'My work in the therapy room is connected to the broader contexts of life. In therapy we take into account your personal story and the relational contexts of your life, from the understanding that we are always connected to the people, stories, and places that shaped us - even if we, or they, are no longer there. This understanding also accompanies me personally: over the past decade I have been researching and reconstructing the family story of my ancestors, who came to Israel as new immigrants from Eastern Europe, through locating documents in archives and through family constellation work.',
@@ -678,12 +697,14 @@ const content = {
       successTitle:'Message sent, thank you!',successSub:'I will get back to you soon.',
       errRequired:'This field is required',errConsent:'Please confirm the policy in order to submit your details',errPhone:'Invalid phone number',errEmail:'Invalid email address',
       contactMethodsLabel:'Other ways to connect',
-      formTitle:'Leave Your Details',
+      startTitle:'How do we begin?',
+      startText:'The first step is a short introductory call at no cost. It is meant to hear what brings you, answer questions, and explore together whether the approach suits you. If it feels right, we schedule a first session.',
+      formTitle:'Leave Your Details and I Will Get Back to You',
       calendlyTitle:'Free Introductory Call',
-      waTitle:'Send a WhatsApp Message',
+      waTitle:'Send Me a WhatsApp Message',
       calendlyBtn:'Book a time',
       waBtn:'Click here',
-      phoneLabel:'Phone Call',
+      phoneLabel:'Call Me',
       phoneBtn:'Call',
       phoneNumber:'050-845-1920',
       locationLabel:'Location',
@@ -787,7 +808,7 @@ function renderApproach() {
   const a = t().approach;
   el('approachInner').innerHTML = `
     <h2 class="sec-h2" style="text-align:${isRtl()?'right':'left'}">${a.title}</h2>
-    <p style="font-size:15px;color:var(--textMid);line-height:1.9;margin:0 0 48px;font-family:'Assistant',sans-serif;white-space:pre-line;text-align:justify">${a.intro}</p>
+    <p style="font-size:15px;color:var(--textMid);line-height:1.75;margin:0 0 48px;font-family:'Assistant',sans-serif;white-space:pre-line;text-align:justify">${a.intro.replace(/\n\n/g,'<span class="para-gap"></span>')}</p>
     <div class="stream-grid">${a.streams.map(s=>`<div class="stream-card"><h3>${s.title}</h3><p>${s.body}</p></div>`).join('')}</div>
     <div style="display:flex;justify-content:center;align-items:center;gap:32px;margin:48px auto 0;flex-wrap:wrap">
       <div class="logo-box"><img src="https://media.base44.com/images/public/6a098e797170ea9e67f23db4/75279c92f_logo-eap.png" alt="EAP"/></div>
@@ -808,14 +829,15 @@ function renderApproach() {
 
 function renderForWho() {
   const fw = t().forWho;
-  const pStyle = `font-size:15px;color:var(--text);line-height:1.9;margin:0;font-family:'Assistant',sans-serif;text-align:justify`;
+  const pStyle = `font-size:15px;color:var(--text);line-height:1.7;margin:0;font-family:'Assistant',sans-serif;text-align:justify`;
   el('forWhoInner').dir = t().dir;
   el('forWhoInner').innerHTML = `
     <h2 class="sec-h2" style="text-align:${isRtl()?'right':'left'}">${fw.title}</h2>
-    <p style="${pStyle};margin-bottom:16px">${fw.intro1}</p>
-    <p style="${pStyle};margin-bottom:40px">${fw.intro2}</p>
+    <p style="${pStyle};margin-bottom:12px">${fw.intro2}</p>
+    <p style="${pStyle};margin-bottom:10px;font-weight:600">${fw.examplesLabel}</p>
+    <ul class="examples-list">${fw.examplesList.map(x=>`<li>${x}</li>`).join('')}</ul>
     <h3 style="font-size:18px;font-weight:700;color:var(--green);margin:0 0 8px;text-align:center;font-family:'Assistant',sans-serif">${fw.challengesTitle}</h3>
-    <p style="font-size:15px;font-weight:700;color:#2B2A27;margin-bottom:24px;text-align:center;font-family:'Assistant',sans-serif">${fw.challengesSub}</p>
+    <p id="challengesAnchor" style="scroll-margin-top:84px;font-size:15px;font-weight:700;color:#2B2A27;margin-bottom:24px;text-align:center;font-family:'Assistant',sans-serif">${fw.challengesSub}</p>
     ${fw.challenges.map(c=>`
       <div class="challenge-card">
         <div class="challenge-header">
@@ -832,6 +854,8 @@ function renderForWho() {
     <div style="background:var(--white);border-radius:14px;padding:20px 28px;border:1px solid rgba(43,42,39,0.08);text-align:center">
       <p style="font-size:15px;font-weight:700;color:#2B2A27;margin:0;font-family:'Assistant',sans-serif">${fw.notFound}</p>
     </div>
+    <h3 style="font-size:17px;font-weight:700;color:var(--green);margin:40px 0 14px;text-align:center;font-family:'Assistant',sans-serif">${fw.howTitle}</h3>
+    <p style="${pStyle};margin-bottom:0">${fw.intro1}</p>
     <div style="background:var(--white);border-radius:14px;padding:28px;border:1px solid rgba(43,42,39,0.08);margin-top:32px">
       <h3 style="font-size:17px;font-weight:700;color:var(--green);margin:0 0 14px;text-align:center;font-family:'Assistant',sans-serif">${fw.processTitle}</h3>
       <p style="${pStyle};margin-bottom:12px">${fw.process1}</p>
@@ -856,7 +880,7 @@ function renderFAQ() {
           <span class="faq-q">${item.q}</span>
           <span class="faq-icon">+</span>
         </button>
-        <div class="faq-answer"><p style="text-align:justify">${item.a}</p></div>
+        <div class="faq-answer"><p style="text-align:justify">${item.a.replace(/\n\n/g,'<span class="para-gap"></span>')}</p></div>
       </div>`).join('')}
     ${makeQuote(f.quote.text, f.quote.author)}
   `;
@@ -904,27 +928,28 @@ function renderContact() {
   el('contactInner').innerHTML = `
     <div style="max-width:900px;margin:0 auto">
       <h2 class="sec-h2" style="text-align:${isRtl()?'right':'left'}">${c.title}</h2>
+      <p style="font-size:16px;line-height:1.8;color:var(--text);margin:0 0 28px;font-family:'Assistant',sans-serif;text-align:${isRtl()?'right':'left'}"><strong>${c.startTitle}</strong> ${c.startText}</p>
       <div class="contact-grid">
         <div class="contact-card">
             <p class="contact-method-label">${c.formTitle}</p>
           <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
             <div class="form-group">
-              <label class="form-label" style="text-align:${isRtl()?'right':'left'}">${c.nameLbl} <span style="color:var(--warm)">*</span></label>
+              <label class="form-label" for="inp-name" style="text-align:${isRtl()?'right':'left'}">${c.nameLbl} <span style="color:var(--warm)">*</span></label>
               <input class="form-input" type="text" name="name" placeholder="${c.namePh}" id="inp-name" oninput="validateField('name')" onblur="touchField('name')" />
-              <p class="form-error" id="err-name"></p>
+              <p class="form-error" role="alert" id="err-name"></p>
             </div>
             <div class="form-group">
-              <label class="form-label" style="text-align:${isRtl()?'right':'left'}">${c.phoneLbl} <span style="color:var(--warm)">*</span></label>
+              <label class="form-label" for="inp-phone" style="text-align:${isRtl()?'right':'left'}">${c.phoneLbl} <span style="color:var(--warm)">*</span></label>
               <input class="form-input" type="tel" name="phone" placeholder="${c.phonePh}" id="inp-phone" style="direction:rtl" oninput="validateField('phone')" onblur="touchField('phone')" />
-              <p class="form-error" id="err-phone"></p>
+              <p class="form-error" role="alert" id="err-phone"></p>
             </div>
             <div class="form-group">
-              <label class="form-label" style="text-align:${isRtl()?'right':'left'}">${c.emailLbl}</label>
+              <label class="form-label" for="inp-email" style="text-align:${isRtl()?'right':'left'}">${c.emailLbl}</label>
               <input class="form-input" type="email" name="email" placeholder="${c.emailPh}" id="inp-email" oninput="validateField('email')" onblur="touchField('email')" />
-              <p class="form-error" id="err-email"></p>
+              <p class="form-error" role="alert" id="err-email"></p>
             </div>
             <div class="form-group">
-              <label class="form-label" style="text-align:${isRtl()?'right':'left'}">${c.msgLbl}</label>
+              <label class="form-label" for="inp-message" style="text-align:${isRtl()?'right':'left'}">${c.msgLbl}</label>
               <textarea class="form-input form-textarea" name="message" placeholder="${c.msgPh}" id="inp-message" rows="4"></textarea>
             </div>
             <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:4px">
@@ -933,7 +958,7 @@ function renderContact() {
                 ${c.consentLbl} <span onclick="showView(8)" style="color:var(--sage);text-decoration:underline;cursor:pointer">${c.consentLink}</span>
               </label>
             </div>
-            <p class="form-error" id="err-consent" style="margin:0 0 10px"></p>
+            <p class="form-error" role="alert" id="err-consent" style="margin:0 0 10px"></p>
             <button type="submit" class="btn-submit" id="submitBtn">${c.send}</button>
             <p id="sendError" style="color:#C0392B;font-size:13px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
           </form>
@@ -995,6 +1020,7 @@ function renderLegal() {
 }
 
 function renderAll() {
+  { const sl = el('skipLink'); if (sl) sl.textContent = (lang==='he') ? 'דלג לתוכן הראשי' : 'Skip to main content'; }
   renderNav();
   renderHome();
   renderApproach();
@@ -1009,6 +1035,10 @@ function renderAll() {
 
 // ── INTERACTIONS ──────────────────────────────────────────────────────────────
 const VIEW_HASHES=['home','approach','who','faq','field','about','contact','accessibility','legal'];
+function goToChallenges() {
+  showView(2);
+  setTimeout(() => { const a = document.getElementById('challengesAnchor'); if (a) a.scrollIntoView(); }, 60);
+}
 function showView(index) {
   document.querySelectorAll('.view').forEach(v => {
     v.classList.remove('active');
