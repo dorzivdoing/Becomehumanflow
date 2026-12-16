@@ -42,7 +42,7 @@
     .nav-btn.active { font-weight:600; color:var(--white); background:var(--sage); }
     .nav-btn.contact-btn { border:2px solid var(--sage); border-radius:50px; padding:6px 14px; color:var(--navy); }
     .nav-btn.contact-btn.active { background:var(--sage); color:var(--white); }
-    .lang-btn { background:transparent; color:var(--sage); border:1.5px solid var(--sage); border-radius:6px; padding:4px 10px; font-size:13px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; flex-shrink:0; }
+    .lang-btn { background:transparent; color:var(--sage); border:1.5px solid var(--sage); border-radius:6px; padding:4px 10px; font-size:14px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; flex-shrink:0; }
     .hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px; min-height:44px; min-width:44px; justify-content:center; align-items:center; flex-shrink:0; }
     .hamburger span { display:block; width:22px; height:2px; background:var(--green); transition:all 0.3s; }
     .mobile-contact { display:none; align-items:center; gap:8px; flex:1; justify-content:center; }
@@ -53,10 +53,11 @@
     .mobile-btn.active { font-weight:600; color:var(--white); background:var(--sage); }
     .mobile-btn.contact-btn { border:2px solid var(--sage); border-radius:50px; }
     .mobile-lang-btn { margin-top:8px; background:transparent; color:var(--sage); border:1.5px solid var(--sage); border-radius:8px; padding:12px 24px; font-size:15px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; width:100%; min-height:48px; }
-    .hero-intro { padding:16px 22px 18px; background:rgba(241,239,233,0.45); backdrop-filter:blur(4px); border-radius:12px; text-align:start; }
-    .hero-intro h1 { font-size:18px; font-weight:700; color:var(--green); line-height:1.45; margin:0 0 8px; font-family:'Assistant',sans-serif; }
-    .hero-intro p { font-size:14.5px; color:var(--textMid); line-height:1.7; margin:0 0 14px; font-family:'Assistant',sans-serif; }
-    .hero-intro .btn-hero-outline { padding:10px 20px; font-size:14px; }
+    .hero-intro { padding:18px 22px 20px; background:rgba(244,241,236,0.72); backdrop-filter:blur(6px); border-radius:12px; text-align:center; }
+    .hero-intro h1, .hero-intro p { text-wrap:balance; }
+    .hero-intro h1 { font-size:clamp(19px,2vw,22px); font-weight:700; color:#1E1D1A; line-height:1.45; margin:0 0 10px; font-family:'Assistant',sans-serif; }
+    .hero-intro p { font-size:16px; font-weight:500; color:#2C2B28; line-height:1.75; margin:0 0 16px; font-family:'Assistant',sans-serif; }
+    .hero-intro .btn-hero-outline { padding:10px 22px; font-size:15px; }
     /* real links styled like the former buttons */
     a.nav-logo, a.nav-btn, a.mobile-btn, a.mobile-contact-btn, a.btn-hero-outline, a.btn-cta { text-decoration:none; }
     a.nav-btn { display:inline-block; }
@@ -71,7 +72,7 @@
     .quote-block { max-width:640px; margin:56px auto 0; text-align:center; padding:40px 32px; }
     .quote-mark { font-size:36px; color:var(--sage); opacity:0.6; margin-bottom:12px; font-family:Georgia,serif; }
     .quote-text { font-size:16px; color:var(--text); line-height:1.9; font-style:italic; font-weight:600; letter-spacing:0.02em; margin:0 0 14px; font-family:'Assistant',sans-serif; }
-    .quote-author { font-size:13px; color:var(--sage); font-weight:600; letter-spacing:0.04em; font-family:'Assistant',sans-serif; }
+    .quote-author { font-size:14px; color:var(--sage); font-weight:600; letter-spacing:0.04em; font-family:'Assistant',sans-serif; }
     /* SECTIONS */
     .section { padding:40px 40px 60px; background:rgba(241,239,233,0.75); flex:1; }
     .section-inner { max-width:700px; margin:0 auto; padding-top:0; }
@@ -84,7 +85,7 @@
     .hero-subtitle { font-size:15px; color:var(--warm); font-weight:500; letter-spacing:0.08em; display:block; margin-bottom:16px; font-family:'Assistant',sans-serif; text-align:center; }
     .hero-poem { margin:0 0 32px; }
     .hero-poem p { font-size:clamp(14px,1.8vw,16px); color:var(--textMid); line-height:1.95; font-family:'Assistant',sans-serif; margin:0 0 10px; font-style:italic; white-space:pre-line; }
-    .hero-poem .poem-author { font-size:12px; color:var(--sage); font-weight:600; margin:0; letter-spacing:0.04em; }
+    .hero-poem .poem-author { font-size:14px; color:var(--sage); font-weight:600; margin:0; letter-spacing:0.04em; }
     .hero-btns { display:flex; flex-direction:row; gap:16px; flex-wrap:wrap; align-items:center; justify-content:center; }
     .hero-btns-row { display:flex; gap:12px; }
 
@@ -108,7 +109,7 @@
     /* FOR WHO CARDS */
     .challenge-card { background:var(--white); border-radius:14px; padding:24px 28px; border:1px solid rgba(43,42,39,0.08); margin-bottom:16px; }
     .challenge-header { display:flex; gap:12px; align-items:flex-start; }
-    .challenge-num { background:var(--sage); color:var(--white); border-radius:50%; width:26px; height:26px; display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; flex-shrink:0; margin-top:2px; font-family:'Assistant',sans-serif; }
+    .challenge-num { background:var(--sage); color:var(--white); border-radius:50%; width:26px; height:26px; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:700; flex-shrink:0; margin-top:2px; font-family:'Assistant',sans-serif; }
     .challenge-title { font-size:16px; font-weight:700; color:var(--green); margin:0 0 8px; font-family:'Assistant',sans-serif; }
     .challenge-body { font-size:15px; color:var(--text); line-height:1.75; margin:0; font-family:'Assistant',sans-serif; }
     .challenge-daily-label { font-size:14px; font-weight:700; color:var(--sage); margin:12px 0 2px; font-family:'Assistant',sans-serif; text-align:center; }
@@ -139,22 +140,22 @@
     .writings-nav { display:flex; align-items:center; justify-content:center; gap:16px; margin-bottom:24px; }
     .writings-nav-btn { background:none; border:1.5px solid var(--sage); border-radius:50%; width:36px; height:36px; cursor:pointer; color:var(--sage); font-size:18px; display:flex; align-items:center; justify-content:center; transition:all 0.3s; }
     .writings-nav-btn:disabled { opacity:0.3; cursor:not-allowed; }
-    .writings-counter { font-size:13px; color:var(--textLight); font-family:'Assistant',sans-serif; }
+    .writings-counter { font-size:14px; color:var(--textLight); font-family:'Assistant',sans-serif; }
     .writing-card { background:rgba(250,248,245,0.85); border-radius:4px; padding:48px 44px; box-shadow:0 2px 20px rgba(43,42,39,0.08); border-right:4px solid #B26E63; border-top:1px solid #7A8B84; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; }
     .writing-card.scrollable { max-height:520px; overflow-y:auto; }
     .writing-card.scrollable .writing-text { max-height:none; }
     .writing-mark { font-size:36px; color:var(--sage); opacity:0.4; margin-bottom:12px; font-family:Georgia,serif; line-height:1; }
     .writing-text { font-size:16px; color:#1A2228; line-height:1.95; margin:0 0 20px; font-style:italic; font-family:'Assistant',sans-serif; white-space:pre-line; font-weight:500; }
-    .writing-author { font-size:13px; color:var(--sage); font-weight:600; margin:0; font-family:'Assistant',sans-serif; }
+    .writing-author { font-size:14px; color:var(--sage); font-weight:600; margin:0; font-family:'Assistant',sans-serif; }
     /* CONTACT */
     .contact-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:32px; align-items:start; max-width:900px; margin:0 auto; }
     .contact-card { background:rgba(250,248,245,0.85); border-radius:16px; padding:36px; box-shadow:0 2px 16px rgba(43,42,39,0.07); border-bottom:3px solid var(--sage); }
     .form-group { margin-bottom:18px; }
-    .form-label { display:block; font-size:13px; color:var(--textLight); margin-bottom:6px; font-weight:600; font-family:'Assistant',sans-serif; }
+    .form-label { display:block; font-size:14px; color:var(--textLight); margin-bottom:6px; font-weight:600; font-family:'Assistant',sans-serif; }
     .form-input, .form-textarea { width:100%; padding:11px 14px; border-radius:8px; border:1.5px solid var(--border); font-size:15px; font-family:'Assistant',sans-serif; background:var(--white); color:var(--text); outline:none; transition:border-color 0.2s; box-sizing:border-box; }
     .form-input:focus, .form-textarea:focus { border-color:var(--sage); }
     .form-textarea { resize:vertical; }
-    .form-error { font-size:12px; color:#C0392B; margin-top:5px; font-family:'Assistant',sans-serif; display:none; }
+    .form-error { font-size:14px; color:#C0392B; margin-top:5px; font-family:'Assistant',sans-serif; display:none; }
     .form-error.show { display:block; }
     .btn-submit { background:var(--warm); color:var(--white); border:none; border-radius:10px; padding:14px 0; font-size:15px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; width:100%; box-shadow:0 4px 14px rgba(178,110,99,0.3); transition:all 0.4s; }
     .btn-submit:hover { opacity:0.9; }
@@ -169,7 +170,7 @@
     .btn-calendly:hover { opacity:0.9; }
     .btn-wa { background:transparent; color:var(--green); border:2px solid var(--sage); border-radius:10px; padding:14px 20px; font-size:15px; font-weight:600; text-decoration:none; font-family:'Assistant',sans-serif; text-align:center; display:block; transition:all 0.4s; }
     .btn-wa:hover { background:rgba(90,122,93,0.08); }
-    .location-label { font-size:12px; font-weight:700; color:var(--textLight); margin:0 0 10px; letter-spacing:0.07em; text-transform:uppercase; font-family:'Assistant',sans-serif; }
+    .location-label { font-size:14px; font-weight:700; color:var(--textLight); margin:0 0 10px; letter-spacing:0.07em; text-transform:uppercase; font-family:'Assistant',sans-serif; }
     .location-text { font-size:15px; color:var(--textMid); line-height:1.7; margin:0 0 16px; font-family:'Assistant',sans-serif; }
     .map-btns { display:flex; gap:10px; }
     .btn-map { flex:1; border:none; border-radius:10px; padding:12px 8px; font-size:14px; font-weight:600; text-decoration:none; font-family:'Assistant',sans-serif; text-align:center; display:block; color:var(--white); transition:all 0.4s; }
@@ -187,7 +188,7 @@
     .sec-h2 { font-size:clamp(26px,5vw,40px); font-weight:400; color:var(--green); margin:0 0 28px; font-family:'Assistant',sans-serif; }
     /* FOOTER */
     footer { background:rgba(43,42,39,0.75); backdrop-filter:blur(8px); padding:28px 24px; text-align:center; }
-    footer p { color:rgba(244,241,236,0.45); font-size:13px; font-weight:300; margin:0; font-family:'Assistant',sans-serif; }
+    footer p { color:rgba(244,241,236,0.45); font-size:14px; font-weight:300; margin:0; font-family:'Assistant',sans-serif; }
     /* LTR helper */
     .ltr { direction:ltr; text-align:left; }
     .rtl { direction:rtl; text-align:right; }
@@ -256,8 +257,8 @@
       <!-- Poem centered over bowl -->
       <div class="hero-inner-row" style="display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;width:100%;gap:40px;padding:0 40px 0 160px;min-height:400px">
         <!-- Intro + poem, top right -->
-        <div class="hero-right-col" style="display:flex;flex-direction:column;gap:16px;align-self:flex-start;flex:0 0 auto;max-width:340px">
-          <div id="heroIntro" class="hero-intro"><!--PR--><h1>פסיכותרפיה בגישת ביוסינתזה · תל אביב, פרדס חנה ואונליין</h1><p>חרדה ומתח יום-יומיים. קושי להירדם, להירגע או לנשום. מחשבות מטרידות. קושי להתמודד עם אבל. תחושת ריקנות. קושי ביחסים. ולצידם: רצון לצמוח, ותחושה שיש אפשרות אחרת טובה יותר ממה שיש עכשיו.</p><a class="btn-hero-outline" href="#contact">לתיאום שיחת היכרות ללא עלות</a><!--/PR--></div>
+        <div class="hero-right-col" style="display:flex;flex-direction:column;gap:16px;align-self:flex-start;flex:0 0 auto;width:390px;max-width:390px">
+          <div id="heroIntro" class="hero-intro"><!--PR--><h1>פסיכותרפיה בגישת ביוסינתזה&nbsp;· תל&nbsp;אביב&nbsp;· פרדס&nbsp;חנה&nbsp;· אונליין</h1><p>חרדה ומתח יום-יומיים. קושי להירדם, להירגע או לנשום. מחשבות מטרידות. קושי להתמודד עם אבל. תחושת ריקנות. קושי ביחסים. ולצידם: רצון לצמוח, ותחושה שיש אפשרות אחרת טובה יותר ממה שיש עכשיו.</p><a class="btn-hero-outline" href="#contact">לתיאום שיחת היכרות ללא עלות</a><!--/PR--></div>
         <div class="hero-poem" id="heroPoemWrap" style="background:rgba(241,239,233,0.45);backdrop-filter:blur(4px);border-radius:12px;padding:24px 32px;flex:0 0 auto;max-width:340px;align-self:flex-start">
           <p id="heroPoem"><!--PR-->ליבי כל כך קטן,
 הוא כמעט בלתי נראה.
@@ -280,7 +281,7 @@
       </div>
     </div>
   </div>
-  <footer style="position:relative;z-index:1"><p id="footerText0"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink0"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer style="position:relative;z-index:1"><p id="footerText0"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink0"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 1: APPROACH -->
@@ -308,7 +309,7 @@
     </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText1"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink1"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText1"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink1"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 2: FOR WHO -->
@@ -399,7 +400,7 @@
           </div>
         </div>
       </div>
-    <p style="font-size:13px;color:#5A6573;font-style:italic;margin:6px 0 20px;text-align:center;font-family:'Assistant',sans-serif">* משתנה מאדם לאדם.</p>
+    <p style="font-size:14px;color:#5A6573;font-style:italic;margin:6px 0 20px;text-align:center;font-family:'Assistant',sans-serif">* משתנה מאדם לאדם.</p>
     <div style="background:var(--white);border-radius:14px;padding:20px 28px;border:1px solid rgba(43,42,39,0.08);text-align:center">
       <p style="font-size:15px;font-weight:700;color:#2B2A27;margin:0;font-family:'Assistant',sans-serif">אם לא מצאת את הנושא שלך בכתוב מעלה, ניתן לכתוב בפנייה ונברר יחד.</p>
     </div>
@@ -417,7 +418,7 @@
     </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText2"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink2"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText2"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink2"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 3: FAQ -->
@@ -489,7 +490,7 @@
   </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText3"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink3"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText3"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink3"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 4: WRITINGS -->
@@ -520,7 +521,7 @@ and why you might have suffered so much, so that in the end, you could witness l
     </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText4"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink4"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText4"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink4"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 5: ABOUT -->
@@ -541,7 +542,7 @@ and why you might have suffered so much, so that in the end, you could witness l
   </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText5"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink5"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText5"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink5"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 6: CONTACT -->
@@ -579,15 +580,19 @@ and why you might have suffered so much, so that in the end, you could witness l
               <label class="form-label" for="inp-message" style="text-align:right">הודעה</label>
               <textarea class="form-input form-textarea" name="message" placeholder="במה אוכל לעזור?" id="inp-message" rows="4"></textarea>
             </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-source" style="text-align:right">איך הגעת אליי?</label>
+              <input class="form-input" type="text" name="how_found" placeholder="למשל: גוגל, המלצה, אינסטגרם" id="inp-source">
+            </div>
             <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:4px">
               <input type="checkbox" name="consent" id="inp-consent" onchange="validateConsent()" style="margin-top:4px;flex-shrink:0;accent-color:var(--sage);width:16px;height:16px">
-              <label for="inp-consent" style="font-size:13px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
+              <label for="inp-consent" style="font-size:14px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
                 אני מסכים/ה למדיניות הפרטיות ומאשר/ת קבלת עדכונים מקצועיים. <a href="#legal" style="color:var(--sage);text-decoration:underline;cursor:pointer">קרא/י תקנון</a>
               </label>
             </div>
             <p class="form-error" role="alert" id="err-consent" style="margin:0 0 10px"></p>
             <button type="submit" class="btn-submit" id="submitBtn">שליחה</button>
-            <p id="sendError" style="color:#C0392B;font-size:13px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
+            <p id="sendError" style="color:#C0392B;font-size:14px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
           </form>
           <div class="success-box" id="successBox">
             <div class="success-icon">✓</div>
@@ -619,7 +624,7 @@ and why you might have suffered so much, so that in the end, you could witness l
     </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText6"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink6"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText6"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink6"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 7: ACCESSIBILITY -->
@@ -638,7 +643,7 @@ and why you might have suffered so much, so that in the end, you could witness l
     </div>
   <!--/PR--></div>
   </div>
-  <footer><p id="footerText7"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink7"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText7"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink7"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
 <!-- VIEW 8: LEGAL -->
@@ -669,7 +674,7 @@ and why you might have suffered so much, so that in the end, you could witness l
 <p>על תנאי שימוש אלו יחולו אך ורק דיני מדינת ישראל. סמכות השיפוט הבלעדית בכל עניין ומחלוקת הנוגעים לאתר זה נתונה לבתי המשפט המוסמכים בישראל.</p>
 <p><em>תאריך עדכון אחרון: דצמבר 2026</em></p><!--/PR--></div>
   </div>
-  <footer><p id="footerText8"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink8"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+  <footer><p id="footerText8"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink8"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 </main>
 
@@ -787,7 +792,7 @@ const content = {
     dir:'rtl', name:'דור זיו',
     navItems:['בית','הגישה','למי מתאים הטיפול?','שאלות נפוצות','מן השדה','אודותיי','קשר','נגישות'],
     langToggle:'EN', footerText:'© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה', legalLinkText:'תקנון ופרטיות',
-    home:{ h1:'פסיכותרפיה בגישת ביוסינתזה · תל אביב, פרדס חנה ואונליין', intro:'חרדה ומתח יום-יומיים. קושי להירדם, להירגע או לנשום. מחשבות מטרידות. קושי להתמודד עם אבל. תחושת ריקנות. קושי ביחסים. ולצידם: רצון לצמוח, ותחושה שיש אפשרות אחרת טובה יותר ממה שיש עכשיו.', introBtn:'לתיאום שיחת היכרות ללא עלות', subtitle:'פסיכותרפיה סומטית פסיכודינמית · תל אביב · פרדס חנה · אונליין', poemLines:'ליבי כל כך קטן,\nהוא כמעט בלתי נראה.\nכיצד יכול אתה לאכסן בתוכו צער כה רב?\n״הבט״, הוא ענה,\n״עיניך קטנות אף יותר,\nובכל זאת - הן מכילות את העולם״', poemAuthor:'- ג׳לאל א-דין רומי', btn1:'למי מתאים הטיפול?', btn2:'אודותיי', btn3:'איך מתחילים תהליך?' },
+    home:{ h1:'פסיכותרפיה בגישת ביוסינתזה · תל אביב · פרדס חנה · אונליין', intro:'חרדה ומתח יום-יומיים. קושי להירדם, להירגע או לנשום. מחשבות מטרידות. קושי להתמודד עם אבל. תחושת ריקנות. קושי ביחסים. ולצידם: רצון לצמוח, ותחושה שיש אפשרות אחרת טובה יותר ממה שיש עכשיו.', introBtn:'לתיאום שיחת היכרות ללא עלות', subtitle:'פסיכותרפיה סומטית פסיכודינמית · תל אביב · פרדס חנה · אונליין', poemLines:'ליבי כל כך קטן,\nהוא כמעט בלתי נראה.\nכיצד יכול אתה לאכסן בתוכו צער כה רב?\n״הבט״, הוא ענה,\n״עיניך קטנות אף יותר,\nובכל זאת - הן מכילות את העולם״', poemAuthor:'- ג׳לאל א-דין רומי', btn1:'למי מתאים הטיפול?', btn2:'אודותיי', btn3:'איך מתחילים תהליך?' },
     approach:{
       title:'גישה שמחברת חיים',
       intro:'הביוסינתזה היא גוף ידע וגישה טיפולית בינלאומיים מעולם הפסיכותרפיה הגופנית שנוסדה בשנות השבעים על ידי החוקר והתרפיסט דייוויד בואדלה. משמעות השם היא אינטגרציה של חיים. נולדה מתוך תפיסה הומניסטית הרואה באדם שלם ומבקשת לחבר בין שלושת ממדי הקיום שלנו: הגופני, הרגשי והרוחני. הגישה מוכרת באיגוד האירופי לפסיכותרפיה (EAP) ופועלת תחת הסטנדרטים של האיגוד האירופי לפסיכותרפיה גופנית (EABP).\n\nהבסיס של הביוסינתזה משלב ערוצי מחקר וטיפול קלאסיים ומודרניים. היא ניזונה מפסיכותרפיית הגוף האנליטית ומשלבת עקרונות של פסיכולוגיית המעמקים, תיאוריית יחסי אובייקט ופסיכולוגיה טרנספרסונלית. בואדלה ביסס את השיטה על תהליכי ההתפתחות הראשוניים ברחם (אמבריולוגיה), מתוך הבנה שניתן לעבוד כמבוגרים על רישומים שהחלו כבר בשלבים מוקדמים אלו והתעצבו לאורך השנים.\n\nכיום, גישות וחוקרים רבים מדגישים כיצד הסומה (הגוף) משפיע ומושפע ישירות דרך נשימה, תנועה, מגע וקשר מבוסס אמון. ייחודה של הביוסינתזה בקליניקה טמון בהיותה ממוקדת במשאבים, בניית קשר מבוסס אמון ואיתור של הנתיב הפתוח עבור האדם ולא להתאימו אליה, מתוך כבוד וסקרנות למערכת שלו. אנו מניחים שמשברים ואירועי החיים הותירו בגוף דפוסים שהגנו ושמרו בעבר, אך כעת חוסמים את החיוניות והחיות. העבודה המשותפת מסייעת למערכת שלך לנוע מתוך המצוקה אל עבר כוחות טבעיים שבך. יחסים שיש בהם אמון וביטחון, המאפשרים לחוות חוויות מתקנות וחדשות מיטיבות, יכולים להביא לשינוי יציב ביומיום - מבלי לפרוץ הגנות באופן אגרסיבי, מבלי לנסות לתקן בצורה מכנית את מה שמרגיש שבור, ומבלי לפתוח פצעים בצורה מכאיבה או מציפה.',
@@ -892,7 +897,7 @@ const content = {
       nameLbl:'שם',namePh:'השם שלך',
       phoneLbl:'טלפון',phonePh:'מספר הטלפון שלך',
       emailLbl:'אימייל',emailPh:'כתובת המייל שלך',
-      timeLbl:'באיזו שעה נוח לך לדבר?',timePh:'למשל: בבוקר, או אחרי 17:00',msgLbl:'הודעה',msgPh:'במה אוכל לעזור?',
+      timeLbl:'באיזו שעה נוח לך לדבר?',timePh:'למשל: בבוקר, או אחרי 17:00',msgLbl:'הודעה',msgPh:'במה אוכל לעזור?',srcLbl:'איך הגעת אליי?',srcPh:'למשל: גוגל, המלצה, אינסטגרם',
       sending:'שולח...',send:'שליחה',
       successTitle:'ההודעה נשלחה, תודה!',successSub:'אחזור אליך בהקדם.',
       errRequired:'שדה חובה',errConsent:'יש לאשר את המדיניות כדי לשלוח את הפרטים',errPhone:'מספר טלפון לא תקין',errEmail:'כתובת אימייל לא תקינה',
@@ -929,7 +934,7 @@ const content = {
     dir:'ltr', name:'Dor Ziv',
     navItems:['Home','The Approach','Who Is It For?','FAQ','From the Field','About','Contact','Accessibility'],
     langToggle:'עב', footerText:'© 2026 Dor Ziv - Biosynthesis Psychotherapy', legalLinkText:'Terms & Privacy',
-    home:{ h1:'Biosynthesis Psychotherapy · Tel Aviv, Pardes Hanna and Online', intro:'Anxiety and everyday tension. Difficulty falling asleep, relaxing or breathing. Troubling thoughts. Difficulty coping with grief. A feeling of emptiness. Difficulty in relationships. And alongside them: a wish to grow, and a sense that there is another, better possibility than what there is now.', introBtn:'Book a Free Introductory Call', subtitle:'Somatic Psychodynamic Psychotherapy · Tel Aviv · Pardes Hanna · Online', poemLines:`My heart is so small,\nit's almost invisible.\nHow can you place such big sorrows in it?\n"Look," he answered,\n"your eyes are even smaller,\nyet they behold the world."`, poemAuthor:'- Jalal al-Din Rumi', btn1:'Who Is It For?', btn2:'About Me', btn3:'How Do We Begin?' },
+    home:{ h1:'Biosynthesis Psychotherapy · Tel Aviv · Pardes Hanna · Online', intro:'Anxiety and everyday tension. Difficulty falling asleep, relaxing or breathing. Troubling thoughts. Difficulty coping with grief. A feeling of emptiness. Difficulty in relationships. And alongside them: a wish to grow, and a sense that there is another, better possibility than what there is now.', introBtn:'Book a Free Introductory Call', subtitle:'Somatic Psychodynamic Psychotherapy · Tel Aviv · Pardes Hanna · Online', poemLines:`My heart is so small,\nit's almost invisible.\nHow can you place such big sorrows in it?\n"Look," he answered,\n"your eyes are even smaller,\nyet they behold the world."`, poemAuthor:'- Jalal al-Din Rumi', btn1:'Who Is It For?', btn2:'About Me', btn3:'How Do We Begin?' },
     approach:{
       title:'A Perspective That Connects Life',
       intro:'Biosynthesis is an internationally recognized somatic psychotherapy method, founded in the 1970s by researcher and therapist David Boadella. The name means integration of life. It emerged from a humanistic vision of the human being as whole, seeking to reconnect the three dimensions of our existence: the physical, the emotional, and the spiritual. The approach has been officially recognized by the European Association for Psychotherapy (EAP) and operates under the standards of the European Association for Body Psychotherapy (EABP). The foundations of Biosynthesis draw on both classical and current streams of research and practice. It is rooted in analytic body psychotherapy and integrates principles from depth psychology, object relations theory, and transpersonal psychology. Boadella grounded the method in early developmental processes in the womb (embryology), from the understanding that as adults we can work with imprints that began in these early stages and shaped us across the years. Today, many approaches and researchers emphasize how the soma (the body) influences and is influenced directly through breath, movement, touch, and trust-based relationship. What makes Biosynthesis distinctive in clinical practice is its resource-focused orientation: building a trust-based relationship and finding the open pathway for the person - rather than fitting them to the method - with respect and curiosity toward their system. We hold that crises and life events have left patterns in the body that once protected and preserved, but now block vitality and aliveness. The shared work helps your system move from distress toward the natural strengths within you. Relationships that hold trust and safety, enabling new and corrective experiences, can bring about stable change in daily life - without breaking through defenses aggressively, without trying to mechanically fix what feels broken, and without opening wounds in a painful or overwhelming way.',
@@ -1038,7 +1043,7 @@ const content = {
       nameLbl:'Name',namePh:'Your name',
       phoneLbl:'Phone',phonePh:'Your phone number',
       emailLbl:'Email',emailPh:'Your email address',
-      timeLbl:'What time is best for you to talk?',timePh:'For example: mornings, or after 5pm',msgLbl:'Message',msgPh:'How can I help?',
+      timeLbl:'What time is best for you to talk?',timePh:'For example: mornings, or after 5pm',msgLbl:'Message',msgPh:'How can I help?',srcLbl:'How did you find me?',srcPh:'For example: Google, a referral, Instagram',
       sending:'Sending...',send:'Send',
       successTitle:'Message sent, thank you!',successSub:'I will get back to you soon.',
       errRequired:'This field is required',errConsent:'Please confirm the policy in order to submit your details',errPhone:'Invalid phone number',errEmail:'Invalid email address',
@@ -1196,7 +1201,7 @@ function renderForWho() {
           </div>
         </div>
       </div>`).join('')}
-    <p style="font-size:13px;color:#5A6573;font-style:italic;margin:6px 0 20px;text-align:center;font-family:'Assistant',sans-serif">${fw.disclaimer}</p>
+    <p style="font-size:14px;color:#5A6573;font-style:italic;margin:6px 0 20px;text-align:center;font-family:'Assistant',sans-serif">${fw.disclaimer}</p>
     <div style="background:var(--white);border-radius:14px;padding:20px 28px;border:1px solid rgba(43,42,39,0.08);text-align:center">
       <p style="font-size:15px;font-weight:700;color:#2B2A27;margin:0;font-family:'Assistant',sans-serif">${fw.notFound}</p>
     </div>
@@ -1299,15 +1304,19 @@ function renderContact() {
               <label class="form-label" for="inp-message" style="text-align:${isRtl()?'right':'left'}">${c.msgLbl}</label>
               <textarea class="form-input form-textarea" name="message" placeholder="${c.msgPh}" id="inp-message" rows="4"></textarea>
             </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-source" style="text-align:${isRtl()?'right':'left'}">${c.srcLbl}</label>
+              <input class="form-input" type="text" name="how_found" placeholder="${c.srcPh}" id="inp-source" />
+            </div>
             <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:4px">
               <input type="checkbox" name="consent" id="inp-consent" onchange="validateConsent()" style="margin-top:4px;flex-shrink:0;accent-color:var(--sage);width:16px;height:16px" />
-              <label for="inp-consent" style="font-size:13px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
+              <label for="inp-consent" style="font-size:14px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
                 ${c.consentLbl} <a href="#legal" style="color:var(--sage);text-decoration:underline;cursor:pointer">${c.consentLink}</a>
               </label>
             </div>
             <p class="form-error" role="alert" id="err-consent" style="margin:0 0 10px"></p>
             <button type="submit" class="btn-submit" id="submitBtn">${c.send}</button>
-            <p id="sendError" style="color:#C0392B;font-size:13px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
+            <p id="sendError" style="color:#C0392B;font-size:14px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
           </form>
           <div class="success-box" id="successBox">
             <div class="success-icon">✓</div>
