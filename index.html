@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="דור זיו, פסיכותרפיסט בגישת ביוסינתזה בתל אביב ואונליין. ליווי מבוגרים בשינוי, משבר, כאב כרוני ואבל, בעבודה עם הגוף והנפש יחד. שיחת הכרות ללא עלות." />
-  <meta property="og:title" content="דור זיו | פסיכותרפיה בגישת ביוסינתזה" />
-  <meta property="og:description" content="פסיכותרפיה בגישת ביוסינתזה בתל אביב ואונליין. שיחת הכרות ללא עלות." />
+  <meta name="description" content="פסיכותרפיה סומטית-פסיכודינמית למבוגרים: שיחה לצד קשב לגוף, לנשימה ולרגש. קליניקות בתל אביב ובפרדס חנה ואונליין. שיחת היכרות ללא עלות." />
+  <meta property="og:title" content="פסיכותרפיה בגישת ביוסינתזה בתל אביב ופרדס חנה | דור זיו – להיות אדם" />
+  <meta property="og:description" content="פסיכותרפיה סומטית-פסיכודינמית למבוגרים: שיחה לצד קשב לגוף, לנשימה ולרגש. קליניקות בתל אביב ובפרדס חנה ואונליין. שיחת היכרות ללא עלות." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dorziv.com/" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"דור זיו - להיות אדם","description":"פסיכותרפיה בגישת ביוסינתזה למבוגרים","url":"https://dorziv.com/","telephone":"+972508451920","areaServed":["תל אביב","פרדס חנה","אונליין"],"availableLanguage":["he","en"]}</script>
-  <title>דור זיו | פסיכותרפיה בגישת ביוסינתזה</title>
+  <title>פסיכותרפיה בגישת ביוסינתזה בתל אביב ופרדס חנה | דור זיו – להיות אדם</title>
+  <!-- Google Search Console: replace CODE_HERE and remove the comment markers to verify the site
+  <meta name="google-site-verification" content="CODE_HERE">
+  -->
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -51,6 +53,17 @@
     .mobile-btn.active { font-weight:600; color:var(--white); background:var(--sage); }
     .mobile-btn.contact-btn { border:2px solid var(--sage); border-radius:50px; }
     .mobile-lang-btn { margin-top:8px; background:transparent; color:var(--sage); border:1.5px solid var(--sage); border-radius:8px; padding:12px 24px; font-size:15px; font-weight:700; cursor:pointer; font-family:'Assistant',sans-serif; width:100%; min-height:48px; }
+    .hero-intro { padding:16px 22px 18px; background:rgba(241,239,233,0.45); backdrop-filter:blur(4px); border-radius:12px; text-align:start; }
+    .hero-intro h1 { font-size:18px; font-weight:700; color:var(--green); line-height:1.45; margin:0 0 8px; font-family:'Assistant',sans-serif; }
+    .hero-intro p { font-size:14.5px; color:var(--textMid); line-height:1.7; margin:0 0 14px; font-family:'Assistant',sans-serif; }
+    .hero-intro .btn-hero-outline { padding:10px 20px; font-size:14px; }
+    /* real links styled like the former buttons */
+    a.nav-logo, a.nav-btn, a.mobile-btn, a.mobile-contact-btn, a.btn-hero-outline, a.btn-cta { text-decoration:none; }
+    a.nav-btn { display:inline-block; }
+    a.mobile-btn { display:flex; align-items:center; justify-content:center; }
+    a.mobile-contact-btn { display:inline-flex; align-items:center; justify-content:center; }
+    a.btn-hero-outline { display:inline-flex; align-items:center; justify-content:center; }
+    a.btn-cta { display:inline-block; }
     /* VIEWS */
     .view { display:none !important; padding-top:64px; }
     .view.active { display:flex !important; flex-direction:column; min-height:100vh; }
@@ -195,7 +208,7 @@
       .writings-bg{padding:24px 20px 48px;}
       /* Mobile hero layout */
       .hero-inner-row{flex-direction:column !important;align-items:center !important;padding:0 16px !important;min-height:auto !important;gap:16px !important;}
-      #heroPoemWrap{max-width:100% !important;width:100%;box-sizing:border-box;}
+      .hero-right-col{max-width:100% !important;width:100%;} #heroPoemWrap{max-width:100% !important;width:100%;box-sizing:border-box;}
       .hero-centered > div:first-child{align-items:center !important;}
       #heroSubtitle{margin-bottom:4px !important;text-align:center;}
       .hero-centered{padding-top:8px !important;}
@@ -215,16 +228,17 @@
   </style>
 </head>
 <body>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"דור זיו – להיות אדם","description":"פסיכותרפיה בגישת ביוסינתזה למבוגרים","url":"https://dorziv.com/","telephone":"+972508451920","areaServed":["תל אביב","פרדס חנה","אונליין"],"availableLanguage":["he","en"],"alternateName":"Become Human","inLanguage":"he"}</script>
 <a href="#mainContent" class="skip-link" id="skipLink" onclick="var m=document.getElementById('mainContent');if(m){m.setAttribute('tabindex','-1');m.focus();}return false;">דלג לתוכן הראשי</a>
 
 <!-- NAV -->
 <nav>
   <div class="nav-inner">
-    <button class="nav-logo" id="navLogo"></button>
-    <div class="nav-links" id="navLinks"></div>
+    <a class="nav-logo" id="navLogo" href="#home"><!--PR-->דור זיו<!--/PR--></a>
+    <div class="nav-links" id="navLinks"><!--PR--><a class="nav-btn active" href="#home" aria-current="page">בית</a><a class="nav-btn" href="#approach">הגישה</a><a class="nav-btn" href="#who">למי מתאים הטיפול?</a><a class="nav-btn" href="#faq">שאלות נפוצות</a><a class="nav-btn" href="#field">מן השדה</a><a class="nav-btn" href="#about">אודותיי</a><a class="nav-btn contact-btn" href="#contact">קשר</a><a class="nav-btn" href="#accessibility">נגישות</a><!--/PR--></div>
     <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="Switch language"></button>
     <div class="mobile-contact">
-      <button class="mobile-contact-btn" id="mobileContactBtn" onclick="showView(6)"></button>
+      <a class="mobile-contact-btn" id="mobileContactBtn" href="#contact"><!--PR-->קשר<!--/PR--></a>
     </div>
     <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false">
       <span id="hb1"></span><span id="hb2"></span><span id="hb3"></span>
@@ -234,99 +248,430 @@
 <div class="mobile-menu" id="mobileMenu"></div>
 
 <main id="mainContent">
-<!-- VIEW 0: HOME | updated 2026-12-10 03:00 -->
-<div class="view active" id="view-0" style="background:url('https://raw.githubusercontent.com/dorzivdoing/Becomehumanflow/main/background1.png') center center / cover no-repeat; display:flex; flex-direction:column; min-height:100vh;">
+<!-- VIEW 0: HOME | updated 2026-12-16 20:10 -->
+<section class="view active" id="home" style="background:url('https://raw.githubusercontent.com/dorzivdoing/Becomehumanflow/main/background1.png') center center / cover no-repeat; display:flex; flex-direction:column; min-height:100vh;">
   <div class="hero-bg">
     <div class="hero-centered" id="heroGrid" style="position:relative;z-index:1;padding-top:16px;display:flex;flex-direction:column;align-items:center;width:100%">
       <!-- Subtitle top -->
-      <div id="heroSubtitle" class="hero-subtitle" style="margin-bottom:16px"></div>
+      <div id="heroSubtitle" class="hero-subtitle" style="margin-bottom:16px"><!--PR-->פסיכותרפיה סומטית פסיכודינמית · תל אביב · פרדס חנה · אונליין<!--/PR--></div>
       <!-- Poem centered over bowl -->
       <div class="hero-inner-row" style="display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;width:100%;gap:40px;padding:0 40px 0 160px;min-height:400px">
-        <!-- Poem top right -->
+        <!-- Intro + poem, top right -->
+        <div class="hero-right-col" style="display:flex;flex-direction:column;gap:16px;align-self:flex-start;flex:0 0 auto;max-width:340px">
+          <div id="heroIntro" class="hero-intro"><!--PR--><h1>פסיכותרפיה בגישת ביוסינתזה · תל אביב, פרדס חנה ואונליין</h1><p>אני דור זיו, פסיכותרפיסט בגישת ביוסינתזה. אני מלווה מבוגרים בתהליך שמשלב שיחה עם קשב לגוף, לנשימה ולרגש, בתקופות של משבר, מעבר או כשמשהו בחיים מבקש להשתנות.</p><a class="btn-hero-outline" href="#contact">לתיאום שיחת היכרות ללא עלות</a><!--/PR--></div>
         <div class="hero-poem" id="heroPoemWrap" style="background:rgba(241,239,233,0.45);backdrop-filter:blur(4px);border-radius:12px;padding:24px 32px;flex:0 0 auto;max-width:340px;align-self:flex-start">
-          <p id="heroPoem"></p>
-          <p class="poem-author" id="heroPoemAuthor"></p>
+          <p id="heroPoem"><!--PR-->ליבי כל כך קטן,
+הוא כמעט בלתי נראה.
+כיצד יכול אתה לאכסן בתוכו צער כה רב?
+״הבט״, הוא ענה,
+״עיניך קטנות אף יותר,
+ובכל זאת - הן מכילות את העולם״<!--/PR--></p>
+          <p class="poem-author" id="heroPoemAuthor"><!--PR-->- ג׳לאל א-דין רומי<!--/PR--></p>
+        </div>
         </div>
         <!-- Buttons side by side at bottom -->
         <div style="display:flex;flex-direction:column;align-items:center;gap:16px;align-self:flex-end;padding-bottom:40px">
           <div style="display:flex;flex-direction:row;gap:20px;justify-content:center">
-            <button class="btn-hero-outline" id="heroBtn1" onclick="showView(2)" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"></button>
-            <button class="btn-hero-outline" id="heroBtn2" onclick="showView(5)" style="display:none"></button>
-            <button class="btn-hero-outline" id="heroBtn3" onclick="showView(6)" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"></button>
+            <a class="btn-hero-outline" id="heroBtn1" href="#who" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"><!--PR-->למי מתאים הטיפול?<!--/PR--></a>
+            <a class="btn-hero-outline" id="heroBtn2" href="#about" style="display:none"><!--PR-->אודותיי<!--/PR--></a>
+            <a class="btn-hero-outline" id="heroBtn3" href="#contact" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"><!--PR-->איך מתחילים תהליך?<!--/PR--></a>
           </div>
-          <button class="btn-hero-outline hero-btn-contact-mobile" id="heroBtn3Mobile" style="display:none" onclick="showView(6)" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"></button>
+          <a class="btn-hero-outline hero-btn-contact-mobile" id="heroBtn3Mobile" style="display:none" href="#contact" onmouseover="this.style.background='rgba(74,110,122,0.45)'" onmouseout="this.style.background='rgba(74,110,122,0.85)'"><!--PR-->איך מתחילים תהליך?<!--/PR--></a>
         </div>
       </div>
     </div>
   </div>
-  <footer style="position:relative;z-index:1"><p id="footerText0"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink0"></button></footer>
-</div>
+  <footer style="position:relative;z-index:1"><p id="footerText0"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink0"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 1: APPROACH -->
-<div class="view" id="view-1">
+<section class="view" id="approach">
   <div class="section">
-    <div class="section-inner-md" id="approachInner"></div>
+    <div class="section-inner-md" id="approachInner"><!--PR-->
+    <h2 class="sec-h2" style="text-align:right">גישה שמחברת חיים</h2>
+    <p style="font-size:15px;color:var(--textMid);line-height:1.75;margin:0 0 48px;font-family:'Assistant',sans-serif;white-space:pre-line;text-align:justify">הביוסינתזה היא גוף ידע וגישה טיפולית בינלאומיים מעולם הפסיכותרפיה הגופנית שנוסדה בשנות השבעים על ידי החוקר והתרפיסט דייוויד בואדלה. משמעות השם היא אינטגרציה של חיים. נולדה מתוך תפיסה הומניסטית הרואה באדם שלם ומבקשת לחבר בין שלושת ממדי הקיום שלנו: הגופני, הרגשי והרוחני. הגישה מוכרת באיגוד האירופי לפסיכותרפיה (EAP) ופועלת תחת הסטנדרטים של האיגוד האירופי לפסיכותרפיה גופנית (EABP).<span class="para-gap"></span>הבסיס של הביוסינתזה משלב ערוצי מחקר וטיפול קלאסיים ומודרניים. היא ניזונה מפסיכותרפיית הגוף האנליטית ומשלבת עקרונות של פסיכולוגיית המעמקים, תיאוריית יחסי אובייקט ופסיכולוגיה טרנספרסונלית. בואדלה ביסס את השיטה על תהליכי ההתפתחות הראשוניים ברחם (אמבריולוגיה), מתוך הבנה שניתן לעבוד כמבוגרים על רישומים שהחלו כבר בשלבים מוקדמים אלו והתעצבו לאורך השנים.<span class="para-gap"></span>כיום, גישות וחוקרים רבים מדגישים כיצד הסומה (הגוף) משפיע ומושפע ישירות דרך נשימה, תנועה, מגע וקשר מבוסס אמון. ייחודה של הביוסינתזה בקליניקה טמון בהיותה ממוקדת במשאבים, בניית קשר מבוסס אמון ואיתור של הנתיב הפתוח עבור האדם ולא להתאימו אליה, מתוך כבוד וסקרנות למערכת שלו. אנו מניחים שמשברים ואירועי החיים הותירו בגוף דפוסים שהגנו ושמרו בעבר, אך כעת חוסמים את החיוניות והחיות. העבודה המשותפת מסייעת למערכת שלך לנוע מתוך המצוקה אל עבר כוחות טבעיים שבך. יחסים שיש בהם אמון וביטחון, המאפשרים לחוות חוויות מתקנות וחדשות מיטיבות, יכולים להביא לשינוי יציב ביומיום - מבלי לפרוץ הגנות באופן אגרסיבי, מבלי לנסות לתקן בצורה מכנית את מה שמרגיש שבור, ומבלי לפתוח פצעים בצורה מכאיבה או מציפה.</p>
+    <div class="stream-grid"><div class="stream-card"><h3>קרקע ותנועה</h3><p>ביסוס תחושת קרקע ויציבות גופנית כמקור ישיר לוויסות רגשי ותחושת ביטחון ומקום בעולם. ערוץ זה מתמקד בשחרור דפוסי מתח, נוקשות וקיפאון כרוניים בשרירים ובשלד, שהצטברו במערכת בעקבות דחק מתמשך או אירועי קיצון וטראומה.</p></div><div class="stream-card"><h3>רגש ונשימה</h3><p>חיבור למקצב הפנימי, ויסות והכלה של רגשות ותחושות אינטנסיביות באמצעות הנשימה. עבודה זו מעניקה תמיכה עמוקה למערכת העצבים, ומאפשרת מעבר ממצבי הצפה או אדישות אל מרכז פנימי יציב ומווסת.</p></div><div class="stream-card"><h3>מחשבות ותשומת לב</h3><p>פיתוח קשב סקרן, חקירה ובהירות מנטלית כלפי המורכבות של התודעה והקשרי העולם שלך. תרגום עדין של תחושות ורגשות למילים בהירות בעלות משמעות, כדי ליצור אינטגרציה שלמה.</p></div></div>
+    <div style="display:flex;justify-content:center;align-items:center;gap:32px;margin:48px auto 0;flex-wrap:wrap">
+      <div class="logo-box"><img src="https://media.base44.com/images/public/6a098e797170ea9e67f23db4/75279c92f_logo-eap.png" alt="EAP"></div>
+      <div class="logo-box"><img src="https://media.base44.com/images/public/6a098e797170ea9e67f23db4/7cf2b25bb_----e1718642093662.png" alt="IFB"></div>
+      <div class="logo-box" style="width:160px;height:80px"><img src="https://raw.githubusercontent.com/dorzivdoing/Becomehumanflow/main/logo-pba.jpg" alt="PBA" style="width:100%;height:100%;object-fit:contain;padding:8px;opacity:0.85"></div>
+    </div>
+    <div class="quote-block">
+    <div class="quote-mark">"</div>
+    <p class="quote-text" style="direction:rtl">כיצד נוכל לארוג יחד את שלושת הממדים היסודיים של הקיום האנושי: הקיום הגופני שלנו, החוויה הפסיכולוגית, והמהות הרוחנית?</p>
+    <p class="quote-author">- דיוויד בואדלה, ״זרמי חיים״</p>
   </div>
-  <footer><p id="footerText1"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink1"></button></footer>
-</div>
+    <div style="max-width:640px;margin:32px auto 0;text-align:center;padding:0 32px">
+      <a href="https://open.spotify.com/episode/7DZFlsJ9LGz3gmzYm53Iv0?si=1fd10509a6c647df" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:#1DB954;color:white;border-radius:50px;padding:12px 24px;text-decoration:none;font-family:'Assistant',sans-serif;font-size:14px;font-weight:600;box-shadow:0 4px 14px rgba(29,185,84,0.3);transition:all 0.3s">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg>
+        לאוהבי האזנה - בפרק ׳מהראש לגוף ובחזרה׳ בפודקאסט ׳מאוזנת׳ של נעה זילברמן, מתראיינת עדי ויניצה, חברת סגל ההוראה ופסיכותרפיסטית בגישה.
+      </a>
+    </div>
+  <!--/PR--></div>
+  </div>
+  <footer><p id="footerText1"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink1"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 2: FOR WHO -->
-<div class="view" id="view-2">
+<section class="view" id="who">
   <div class="section">
-    <div class="section-inner-md" id="forWhoInner"></div>
+    <div class="section-inner-md" id="forWhoInner"><!--PR-->
+    <h2 class="sec-h2" style="text-align:right">למי מתאימה פסיכותרפיה בגישת ביוסינתזה?</h2>
+    <p style="font-size:15px;color:var(--text);line-height:1.7;margin:0;font-family:'Assistant',sans-serif;text-align:justify;margin-bottom:12px">הטיפול מתאים לכל מי שמרגיש שתופעות רגשיות, מנטליות או פיזיות שונות מופיעות אצלו בעקבות חוויות קשות ואירועי חיים. בין אם מדובר באירוע חד-פעמי חריף או בהתמודדות מתמשכת; בין אם זה קרה בשלב מוקדם או מאוחר בחיים; ובין אם הסיבה לתחושות האלו ידועה וברורה לך לחלוטין או שנותרה עמומה, מבלבלת ולא מוסברת.</p>
+    <p style="font-size:15px;color:var(--text);line-height:1.7;margin:0;font-family:'Assistant',sans-serif;text-align:justify;margin-bottom:10px;font-weight:600">למשל:</p>
+    <ul class="examples-list"><li>חרדה - לחץ, מתח יום-יומי, גם כשאין סיבה ברורה</li><li>עייפות שלא עוברת, או תחושה של חוסר חיוּת</li><li>כאב או מתח כרוני בגוף ללא הסבר רפואי</li><li>קושי בהתמודדות עם אבל לאחר פרידה או פטירה של אדם קרוב</li><li>תחושה של התנתקות, ריקנות או ״אני לא כאן״</li><li>קושי להיות בקשר בלי להיעלם או להיבלע בו</li><li>קושי לישון, להירגע או לנשום עמוק</li><li>חוויה קשה מהעבר שממשיכה להופיע בהווה</li><li>אחרי תאונה, פציעה או מחלה: תחושה שהגוף כבר לא מוכר או בטוח</li><li>שינוי גדול בחיים (פרידה, מעבר, הורות, מחלה) שמערער את הקרקע</li><li>תחושת תקיעות: ברור שמשהו צריך להשתנות, ולא ברור מאיפה להתחיל</li><li>קושי להרגיש כעס, שמחה או כל רגש בכלל</li></ul>
+    <h3 style="font-size:18px;font-weight:700;color:var(--green);margin:0 0 8px;text-align:center;font-family:'Assistant',sans-serif"></h3>
+    <p id="challengesAnchor" style="scroll-margin-top:84px;font-size:15px;font-weight:700;color:#2B2A27;margin-bottom:24px;text-align:center;font-family:'Assistant',sans-serif">אתגרים ונושאים להם ניתן לתת מענה בתהליך:</p>
+    
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">1</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">לחץ, חרדה ודריכות יתר</h4>
+            <p class="challenge-body" style="text-align:justify">כשהמערכת העצבית פועלת בעומס יתר ממושך או נושאת רישום של אירוע סוער מן העבר, החרדה והדריכות מפסיקות להיות רק "מחשבה" והופכות למצב קיומי קבוע המנהל את הגוף.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">חוסר שקט פנימי לאורך זמן, בהלה מרעשים או גירויים קטנים, כתפיים מורמות ונוקשות, נשימה קצרה או שטחית, דפיקות לב מואצות, תחושת איום שעלול להגיע בכל רגע, הצפה פתאומית או מועקה בבית החזה המקשים על היכולת להרפות, להירגע, לנוח ולישון.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">2</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">דכדוך, נסיגה וחוסר חיוניות</h4>
+            <p class="challenge-body" style="text-align:justify">לעיתים, כדי להגן על עצמנו מכאב, פחד או מהצפה שהיו גדולים מכפי שהמערכת יכלה לשאת, הגוף והנפש נוקטים בצמצום ונסיגה, מה שמוביל תחושה של תקיעות והפחתת תחושת חיוניות טבעית.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">תחושת ריקנות, כובד פיזי בגפיים כאילו נדרש מאמץ עצום רק כדי להזיז את הגוף, נטייה להתנתק מהסביבה או מהגוף, קהות רגשית וחושית, חוסר חום פיזי, מבט או יציבה רופסים או עמומים.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">3</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">אבל ואובדן</h4>
+            <p class="challenge-body" style="text-align:justify">צער עמוק ואובדן של אדם קרוב, מערכת יחסים או שלב משמעותי בחיים, המתרחש בסביבה ובעולם, משנים את המערכת שחיים בה. לעיתים קשה לגעת בתכנים האלו והם מרגישים נפיצים או מסוכנים.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">כובד פיזי בלב או בגפיים, שאלות קיומיות, תחושת חוסר משמעות או חוסר ערך, חוויה של זמן קופא בעוד העולם ממשיך לנוע כרגיל, התקפי זעם או כעס שמרגיש שלא נגמר, קושי לבכות או להרגיש רגשות.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">4</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">קשיים במערכות יחסים, גבולות וקשר</h4>
+            <p class="challenge-body" style="text-align:justify">האופן שבו אנחנו מתקשרים עם העולם קשור ישירות לגבולות הגופניים והאנרגטיים שלנו. ליכולת להישאר בקשר עם עצמנו בזמן שבקשר עם אחר, במיוחד אם הגבולות הללו נפרצו או נפגעו בעבר.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">תחושה של "היבלעות", דריכות גבוהה או תחושה של ׳אני נעלם׳ בתוך זוגיות או מול סמכות, קושי פיזי להגיד "לא" (הרגשה של מחנק או כיווץ בגרון), או לחלופין בניית חומות נוקשות ומשוריינות שמובילות לבדידות.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">5</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">תופעות רגשיות וגופניות</h4>
+            <p class="challenge-body" style="text-align:justify">פעמים רבות הגוף "מדבר" ומנציח תאונות, פציעות או חוויות רגשיות קשות מן העבר דרך סימפטומים, כאבים כרוניים או תחושות מצוקה משתנות, מבלי שיש להם פתרון או הסבר רפואי ברור.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">כאבים שהוגדרו פסיכוסומטיים, תופעות גופניות שלא חולפות, שינוי משמעותי בתחושת העצמי, חוסר תחושה, חוויות של פלאשבקים.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">6</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">משברי חיים ומשברים רפואיים</h4>
+            <p class="challenge-body" style="text-align:justify">מפגש פתאומי עם חולי, פציעה, או שינוי דרמטי במצב הבריאותי, מייצר לעיתים טראומה רפואית המטלטלת את תחושת השליטה והביטחון הבסיסית בעולם ומציף שאלות קיומיות גדולות.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">חוויה עמוקה של בגידת הגוף, פחד קיומי מהעתיד, חוסר אונים בתפקוד הגוף, קושי ומתח בהסתגלות למגבלות חדשות שנכפו על ידי תאונה, פציעה או מחלה.</p>
+          </div>
+        </div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-header">
+          <span class="challenge-num">7</span>
+          <div style="flex:1">
+            <h4 class="challenge-title" style="text-align:right">צמיחה, העמקה וחיבור לחיוּת</h4>
+            <p class="challenge-body" style="text-align:justify">פנייה לטיפול לא חייבת לנבוע רק מתוך שבר חריף. לעיתים הדחף להתחיל תהליך מגיע מתוך רצון פנימי עמוק להאט את הקצב האוטומטי של החיים, להכיר את עצמך ולחיות חיים מלאים יותר.</p>
+            <p class="challenge-daily-label">איך זה יכול להחוות ביום יום?*</p>
+            <p class="challenge-daily" style="text-align:justify;margin:0;line-height:1.7;white-space:normal">תחושה עמומה של תקיעות ביומיום, "אוטומט" קבוע ותחושת חוסר חיוניות, לצד דחף פנימי שקט המבקש להעמיק, לחקור, ללכת אחר דחף וסקרנות טבעיים. רצון לחיבור לסמכות פנימית ויציבות בעולם.</p>
+          </div>
+        </div>
+      </div>
+    <p style="font-size:13px;color:#5A6573;font-style:italic;margin:6px 0 20px;text-align:center;font-family:'Assistant',sans-serif">* משתנה מאדם לאדם.</p>
+    <div style="background:var(--white);border-radius:14px;padding:20px 28px;border:1px solid rgba(43,42,39,0.08);text-align:center">
+      <p style="font-size:15px;font-weight:700;color:#2B2A27;margin:0;font-family:'Assistant',sans-serif">אם לא מצאת את הנושא שלך בכתוב מעלה, ניתן לכתוב בפנייה ונברר יחד.</p>
+    </div>
+    <h3 style="font-size:17px;font-weight:700;color:var(--green);margin:40px 0 14px;text-align:center;font-family:'Assistant',sans-serif">איך זה עובד?</h3>
+    <p style="font-size:15px;color:var(--text);line-height:1.7;margin:0;font-family:'Assistant',sans-serif;text-align:justify;margin-bottom:0">פסיכותרפיה בגישת ביוסינתזה מציעה תהליך חוויתי שבו, מעבר לשיח ובתוכו, נתייחס למה שמתרחש בגוף - מחשבות, תחושות, רגשות, זיכרונות, דימויים ועוד. אלה ישמשו שותפים בתהליך של בירור, עיבוד, וויסות וחיבור. היא מעודדת קשר אנושי שנרקם בקשיבוּת ומתבסס בו אמון. בתהליך יש קשב למתרחש בגוף ובמרחב המשותף ולרצונות העמוקים והמהותיים שנובעים בו, ותנועה בכיוונים הפתוחים מאפשרת להתקדם במקומות שהמילים לבדן לפעמים אינן יכולות להגיע אליהם.</p>
+    <p style="font-size:15px;color:var(--text);line-height:1.7;margin:0;font-family:'Assistant',sans-serif;text-align:justify;text-align:center;margin:24px 0 0"><a href="#faq" onclick="goToFaq(&quot;איך בנוי תהליך&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">איך בנוי תהליך טיפולי ומה אפשר לצפות?</a></p>
+    <div class="quote-block">
+    <div class="quote-mark">"</div>
+    <p class="quote-text" style="direction:rtl">אולי זה לא סיפור שמח. אבל הוא אמיתי והוא שלי</p>
+    <p class="quote-author">- מתוך הספר ירושה רגשית מאת גלית אטלס</p>
   </div>
-  <footer><p id="footerText2"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink2"></button></footer>
-</div>
+    <div class="cta-box">
+      <p>לבחור בטיפול משמעו לעשות צעד לקראת קיום אנושי מלא ונוכח - מתוך הבנה שלהיות אדם בוגר בעולם זהו תהליך שלוקח זמן, הסכמה וחניכה.</p>
+      <a class="btn-cta" href="#contact">איך מתחילים תהליך?</a>
+    </div>
+  <!--/PR--></div>
+  </div>
+  <footer><p id="footerText2"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink2"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 3: FAQ -->
-<div class="view" id="view-3">
+<section class="view" id="faq">
   <div class="section">
-    <div class="section-inner" id="faqInner"></div>
+    <div class="section-inner" id="faqInner"><!--PR-->
+    <h2 class="sec-h2" style="text-align:right">שאלות נפוצות</h2>
+    
+      <div class="faq-item" id="faq-0">
+        <button class="faq-btn" onclick="toggleFaq(0)" style="text-align:right">
+          <span class="faq-q">מה זה בכלל פסיכותרפיה בגישת ביוסינתזה?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">פסיכותרפיה בגישת ביוסינתזה מניחה שהגוף והנפש הם יחידה אחת. לדוגמה, כשמישהו עושה משהו שגורם לנו לכעוס, אנו נוטים לחשוב על כך שהוא מעצבן, לא מצליחים להתמקד בדבר אחר ובמקביל מרגישים חום ומתח גבוה מתפשטים בגוף.<span class="para-gap"></span>אירועי עבר והווה, משברים ומתחים אינם נשמרים רק כזיכרון מנטלי, אלא מותירים רישום במערכת העצבים, ברקמות השרירים ובדפוסי הנשימה. במפגשים, לצד השיחה והקשר הנבנה, אנו מפנים קשב למה שמתרחש מתחת למילים. דרך נשימה, דמיון, תנועה ולעיתים מגע מושכל, אנו מגלים את הנתיב שנגיש וזמין עבורך, ומגיעים למקומות שהדיבור לבדו אינו מגיע אליהם.</p></div>
+      </div>
+      <div class="faq-item" id="faq-1">
+        <button class="faq-btn" onclick="toggleFaq(1)" style="text-align:right">
+          <span class="faq-q">האם הטיפול מחייב מגע?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">לא. הגישה מאפשרת ומציעה שימוש במגע מושכל ומכבד ככלי לעבודה, אך זה <strong>אינו</strong> תנאי הכרחי להצלחת התהליך, כפי שניתן ללמוד מתהליכים טיפוליים שלמים שנעשו אונליין. כל עבודה הכוללת מגע נעשית אך ורק בהסכמה מלאה ומפורשת שלך ותלויה לחלוטין בהעדפה האישית ובגבולות של שני הצדדים במפגש. אם קיימת רתיעה או העדפה לעבוד ללא מגע כלל, התהליך יתבצע באופן מלא דרך שיחה, קשב, נשימה, דמיון ותנועה, ובכל דרך נוספת שמתאימה לך.</p></div>
+      </div>
+      <div class="faq-item" id="faq-2">
+        <button class="faq-btn" onclick="toggleFaq(2)" style="text-align:right">
+          <span class="faq-q">מה קורה במפגש הראשון?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">המפגש הראשון מוקדש להיכרות ראשונית. זוהי הזמנה עבורך להביא את הסיפור שלך, להעלות שאלות וחששות, ולשתף באתגרים, במטרות ובקשיים שהובילו אותך לפנות לטיפול. עבורי זו הזדמנות להכיר ולהקשיב לעולם שלך, להציע הצעות ולבחון יחד איתך האם הגישה הטיפולית מתאימה לך.<span class="para-gap"></span>אין שום מחויבות להמשך תהליך בעצם ההגעה למפגש זה, אך אני מציע להתייחס לארבעת המפגשים הראשונים כמהלך המיועד ליצירת קשר ראשוני, תחילת ביסוס אמון ובדיקת התאמה הדדית.<span class="para-gap"></span>אם זה מרגיש נכון, אפשר <a href="#contact" onclick="showView(6);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">ליצור קשר ולתאם שיחת הכרות קצרה</a>.</p></div>
+      </div>
+      <div class="faq-item" id="faq-3">
+        <button class="faq-btn" onclick="toggleFaq(3)" style="text-align:right">
+          <span class="faq-q">מה משך המפגש, התדירות ומדיניות הביטולים?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">מפגש נמשך כשעה ומתקיים אחת לשבוע.<span class="para-gap"></span>אפשר לבטל או לדחות מפגש ללא עלות עד 24 שעות לפני מועדו. ביטול בפחות מ-24 שעות לפני המפגש מחויב בתשלום.<span class="para-gap"></span>לפני תחילת התהליך אפשר לקיים <a href="#contact" onclick="showView(6);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">שיחת הכרות קצרה ללא עלות</a>.</p></div>
+      </div>
+      <div class="faq-item" id="faq-4">
+        <button class="faq-btn" onclick="toggleFaq(4)" style="text-align:right">
+          <span class="faq-q">איך בנוי תהליך טיפולי ומה אפשר לצפות?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">בתחילת התהליך נברר יחד מה מביא אותך ומהן המטרות שלך, והן יהיו הכיוון לעבודה שלנו. הן יכולות להשתנות בהמשך.<span class="para-gap"></span>במהלך התהליך אזמין אותך לשתף את מה שקורה בחיים שלך סביב הנושאים ואת מה שקורה במרחב הטיפולי עצמו: בתחושות, ברגשות, מחשבות, זכרונות ובקשר שנוצר. אין סדר קבוע, וכל מפגש יכול להיפתח ממה שנוכח ופעיל בו ולפי העדפות ונטיות אישיות.<span class="para-gap"></span>אחת לזמן מה נבדוק האם המטרות איתן הגעת הושגו. אם ארגיש שהן הושגו אשתף אותך בכך. התהליך מסתיים לבקשתך וכשיש תחושת מוכנות, ותמיד מתוך חשיבה ושיח משותפים. לאחר שיוחלט על סוף התהליך, נקדיש מספר מפגשים לעיבוד ואינטגרציה של התהליך וסיום מכבד.<span class="para-gap"></span><a href="#faq" onclick="goToFaq(&quot;כמה זמן נמשך הטיפול&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">כמה זמן נמשך הטיפול?</a></p></div>
+      </div>
+      <div class="faq-item" id="faq-5">
+        <button class="faq-btn" onclick="toggleFaq(5)" style="text-align:right">
+          <span class="faq-q">איך נראה מפגש טיפולי בקליניקה באופן מעשי?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">למפגש אין מבנה קבוע. מתחילים בשיחה ובהקשבה, ומשם אפשר לגשת לנושאים איתם הגעת באותו היום, או להמשיך ולהעמיק בנושא שנגענו בו לאורך זמן. מתוך השיח ודרך גישת הביוסינתזה – נברר, נחקור, נשאל, נבדוק, נתנסה ונגלה מה מבקש את תשומת הלב שלך.<span class="para-gap"></span>בהתאם לכך, נפגוש יחד שאלות פתוחות, פחדים עתיקים, גילויים מרגשים, דפוסים שמשתחזרים, כאבים שעוד כואבים וכאלו שהחלימו, לצד תנועות מעניינות וחדשות. אנו מתקדמים בקצב שמתאים למערכת שלך, מבלי לייצר הצפה או דחיפה מעבר לגבולות היכולת שלך. אנחנו לא פורצים הגנות.</p></div>
+      </div>
+      <div class="faq-item" id="faq-6">
+        <button class="faq-btn" onclick="toggleFaq(6)" style="text-align:right">
+          <span class="faq-q">כמה זמן נמשך הטיפול ומה ההבדל בין תהליך קצר לתהליך ארוך?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">כל תהליך הוא ייחודי ומותאם אליך ולצרכים שלך באופן אישי. משך התהליך נגזר ישירות מהבקשה ומהמטרות איתן הגעת, ואנו מתאמים ציפיות סביבו כבר במפגשים הראשונים:<span class="para-gap"></span>תהליך ממוקד וקצר מועד (עד חצי שנה): מתאים בדרך כלל סביב התמודדות עם משבר נקודתי, שינוי פתאומי או צומת חיים ספציפי. המיקוד הוא ברכישת כלים סומטיים מעשיים לוויסות, ביסוס עוגנים והחזרת תחושת קרקוע וביטחון.<span class="para-gap"></span>תהליך מעמיק וארוך טווח (שנה ומעלה): מתאים כאשר הבקשה נוגעת בדפוסים כרוניים מתמשכים, אירועים דרמטיים שהותירו חותם משמעותי, טראומה מורכבת, קשיים עמוקים במערכות יחסים, או רצון עמוק בחקירה עצמית.</p></div>
+      </div>
+      <div class="faq-item" id="faq-7">
+        <button class="faq-btn" onclick="toggleFaq(7)" style="text-align:right">
+          <span class="faq-q">מהי גישת ביוסינתזה (Biosynthesis) והאם היא מוכרת מבחינה מקצועית?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p style="text-align:justify">ביוסינתזה היא גישה ותיקה ומוכרת של פסיכותרפיה גופנית-אנליטית, שנוסדה לפני למעלה מ-45 שנים על ידי דייוויד בואדלה. משמעות השם היא אינטגרציה של חיים והיא מבוססת על יצירת חיבור מחודש ואיזון בין שלושת ממדי הקיום היסודיים שלנו: הקיום הגופני, החוויה הפסיכולוגית והמהות הרוחנית.<span class="para-gap"></span>הגישה נשענת על תפיסות מתחומי הנוירוביולוגיה והאמבריולוגיה (התפתחות העובר). היא מוכרת באופן רשמי על ידי האיגוד האירופי לפסיכותרפיה (EAP) והאיגוד האירופי לפסיכותרפיה גופנית (EABP). למדתי בישראל בביה״ס לפסיכותרפיה בגישת הביוסינתזה, והתעודה שלי הוסמכה מטעם המכון הבינלאומי לביוסינתזה בשוויץ (IIBS). העבודה הקלינית שלי מתבצעת תחת הדרכה מקצועית קבועה.</p></div>
+      </div>
+    <div class="quote-block">
+    <div class="quote-mark">"</div>
+    <p class="quote-text" style="direction:rtl">ואם אוכל לנסות ולסכם מהי עמדה טיפולית, הרי שחלק ניכר ממנה הוא ללמד אותך להיות מאוד מכבד כלפי המורכבות של המיינד שלך; להבין שהוא לא בדיוק דבר שברור לך מאליו</p>
+    <p class="quote-author">- תרגום לא מדויק של מילותיו של אלן דה בוטון, סביב השאלה למה בכלל להגיע לטיפול, מתוך ראיון בהשתתפותו</p>
   </div>
-  <footer><p id="footerText3"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink3"></button></footer>
-</div>
+  <!--/PR--></div>
+  </div>
+  <footer><p id="footerText3"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink3"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 4: WRITINGS -->
-<div class="view" id="view-4">
+<section class="view" id="field">
   <div class="writings-bg">
     <div class="writings-photo-bg"></div>
     <div class="writings-overlay"></div>
-    <div class="writings-content" id="writingsInner"></div>
+    <div class="writings-content" id="writingsInner"><!--PR-->
+    <h2 style="font-size:clamp(26px,5vw,40px);font-weight:400;color:var(--green);text-align:right;margin:0 0 32px;font-family:'Assistant',sans-serif">השראה עונתית שנאספה או נכתבה</h2>
+    <div class="writings-nav">
+      <button class="writings-nav-btn" onclick="prevWriting()" aria-label="Previous" disabled="">‹</button>
+      <span class="writings-counter">1 / 11</span>
+      <button class="writings-nav-btn" onclick="nextWriting()" aria-label="Next">›</button>
+    </div>
+    <div class="writing-card">
+      <div>
+        <div class="writing-mark" style="text-align:left">"</div>
+        <p class="writing-text" style="direction:ltr;text-align:left">It's still possible to fully understand you have been always been the place where the miracle has happened:
+
+that you have been since your birth, the bread given and the wine lifted, the change witnessed and the change itself,
+that you have secretly been, all along, a goodness that can continue to be a goodness to itself.
+It's still possible in the end
+to realize why you are here
+and why you have endured,
+and why you might have suffered so much, so that in the end, you could witness love, miraculously arriving from nowhere, crossing bravely as it does, out of darkness, from that great and spacious stillness inside you, to the simple, light-filled life of being said.</p>
+      </div>
+      <p class="writing-author" style="direction:ltr;text-align:left">- David Whyte, Still Possible</p>
+    </div>
+  <!--/PR--></div>
   </div>
-  <footer><p id="footerText4"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink4"></button></footer>
-</div>
+  <footer><p id="footerText4"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink4"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 5: ABOUT -->
-<div class="view" id="view-5">
+<section class="view" id="about">
   <div class="section">
-    <div class="section-inner" id="aboutInner"></div>
+    <div class="section-inner" id="aboutInner"><!--PR-->
+    <div style="display:flex;justify-content:center;margin:0 0 24px">
+      <div style="width:160px;height:160px;border-radius:50%;overflow:hidden;border:3px solid var(--sage);box-shadow:0 8px 32px rgba(43,42,39,0.13)">
+        <img src="https://media.base44.com/images/public/6a098e797170ea9e67f23db4/c9487d0c4_WhatsAppImage2024-03-10at212726.jpeg" alt="Dor Ziv" style="width:100%;height:100%;object-fit:cover;object-position:center 25%">
+      </div>
+    </div>
+    <h2 class="sec-h2" style="text-align:right">מעט עליי</h2>
+    <p class="about-p" style="text-align:justify">שלום, אני דור.</p><p class="about-p" style="text-align:justify">הבחירה לעסוק בתחום הגיעה מתוך מחקר ועיבוד אישי ומקצועי עמוק שהחל לפני כ-12 שנים, והוביל אותי לחקור דרכים בהן הגוף והנפש נפגשים וקשורים. לאחר שירות צבאי משמעותי יצאתי למסע של חקירה, התנסות וגילוי.</p><p class="about-p" style="text-align:justify">מאז 2017 אני מלווה בקליניקה מבוגרים בתהליכי שינוי, התמודדות וצמיחה מתוך משבר, באופן פרטני, פנים אל פנים ואונליין. דרכי המקצועית החלה בעבודה עם יוגה טיפולית (ובהמשך שימשתי גם כעוזר הוראה בהכשרת מטפלים ומורים בתחום). התמחיתי בליווי אנשים החיים עם כאבים כרוניים ומחלות אוטואימוניות, אנשים בשיקום מפגיעות ופציעות, ובוויסות רגשי וגופני. <a href="#who" onclick="goToChallenges();return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">(לרשימת הנושאים שאפשר לתת להם מענה בטיפול)</a></p><p class="about-p" style="text-align:justify">מ-2022 אני מטפל כפסיכותרפיסט בגישת ביוסינתזה; מוסמך מטעם המכון הבינלאומי בשוויץ (IIBS). התחברתי לביוסינתזה כי היא מתאימה את עצמה לאדם, ולא להפך, ומאפשרת עבודה עמוקה ברבדים שונים - שיח, תנועה, מגע מושכל, דמיון, נשימה, יחסים ועוד. היא מבוססת על יצירת חיבור וקישור בין חלקים שונים בנו, ומאפשרת לנוע מתוך מצוקה אל עבר משאבים טבעיים, חיוניות וחיוּת. <a href="#faq" onclick="goToFaq(&quot;מחייב מגע&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">(האם הטיפול מחייב מגע?)</a></p><p class="about-p" style="text-align:justify">כיום אני עוזר הוראה בבית הספר לביוסינתזה בישראל, ולאחרונה התחלתי את הכשרת המדריכים (Supervisors) בגישה. הטיפול בקליניקה הפרטית מתנהל תחת הדרכה מקצועית קבועה, במסגרת של תהליכים קצרי מועד וממוקדים או תהליכים מעמיקים ארוכי טווח.</p><p class="about-p" style="text-align:justify">העבודה שלי בחדר הטיפולים מחוברת להקשרים הרחבים של החיים. בטיפול אני לוקח בחשבון את הסיפור האישי ואת הקשרי חייך, מתוך הבנה שאנחנו תמיד קשורים לאנשים, לסיפורים ולמקומות שעיצבו אותנו, גם אם אנחנו או הם כבר לא שם. תפיסה זו מלווה אותי גם באופן אישי: בעשור האחרון אני חוקר ובונה את הסיפור המשפחתי של אבותיי, שהגיעו כעולים חדשים ממזרח אירופה, באמצעות איתור מסמכים בארכיונים וגם דרך קונסטלציה משפחתית.</p><p class="about-p" style="text-align:justify">המבט הרחב והזיקה לשורשים שמהם צומחים אנשים הובילו אותי אל עולמות התוכן של טקסי אבל, חיים ומוות. הוסמכתי כמנחה בתוכנית ׳אבל כשער לחיים׳ של פרנסיס וולר (Francis Weller), ואני שואב השראה קבועה ממשנתם של סטיבן ג׳נקינסון (Stephen Jenkinson) ואלחנדרו חודורובסקי (Alejandro Jodorowsky). כיום אני פועל כאיש צוות בטקסי אבל קהילתיים, מתוך צורך אישי, ומתוך תחושת שליחות והכרח ב׳טכנולוגיה׳ כזו כמענה לאתגרים של בני האדם בימינו.</p><p class="about-p" style="text-align:justify">לאורך השנים יזמתי והקמתי מיזמים המשלבים גוף וקהילה: הקמתי את זוּזוּ, מרחב לאירועי תנועה אלטרנטיביים המאפשר ביטוי אישי חופשי, והייתי מייסד-שותף של Bodyfulness (מיזם Wellness לארגונים).</p><p class="about-p" style="text-align:justify">מחוץ לקליניקה החקירה העצמית שלי נמשכת בחיבור למעגלי החיים, לעונות השנה, למקומיוּת, ליצירה ויופי: לימודי שפת הציפורים, חקלאות יצרנית מתחשבת בסביבה ושימור מזון, חקירת תנועה ממוקדת רקמת פאשיה, מוזיקה, שירה כתובה, ושפת האחרוּת המופלאה, שבתוכה ולצידה אנחנו חיים.</p><p class="about-p" style="text-align:justify">אל המפגשים הטיפוליים אני מביא איתי הקשבה עמוקה, נוכחות, סקרנות, הבחנה והומור. הכוונה המרכזית שמנחה אותי היא לבנות יחד איתך יחסים טיפוליים שיש בהם מפגש אנושי בגובה העיניים, אמון, כבוד וקצב שמתאימים לך ולהקשרים הייחודיים של חייך.</p>
+    <div class="quote-block">
+    <div class="quote-mark">"</div>
+    <p class="quote-text" style="direction:rtl">חשבתי שאני רוצה להיות משורר, אבל בעומק ליבי - רציתי פשוט להיות שיר.</p>
+    <p class="quote-author">- חיימה גיל דה בידמה</p>
   </div>
-  <footer><p id="footerText5"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink5"></button></footer>
-</div>
+  <!--/PR--></div>
+  </div>
+  <footer><p id="footerText5"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink5"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 6: CONTACT -->
-<div class="view" id="view-6">
+<section class="view" id="contact">
   <div class="section">
-    <div id="contactInner"></div>
+    <div id="contactInner"><!--PR-->
+    <div style="max-width:900px;margin:0 auto">
+      <h2 class="sec-h2" style="text-align:right">איך מתחילים תהליך?</h2>
+      <p style="font-size:16px;line-height:1.8;color:var(--text);margin:0 0 28px;font-family:'Assistant',sans-serif;text-align:right">הצעד הראשון הוא שיחת הכרות קצרה וללא עלות. היא נועדה לשמוע מה מביא אותך, לענות על שאלות ולבדוק יחד אם הגישה מתאימה. אם נרגיש שכן, נקבע מפגש ראשון. <a href="#faq" onclick="goToFaq(&quot;הראשון&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">מה קורה במפגש הראשון?</a></p>
+      <h3 style="font-size:18px;font-weight:700;color:var(--green);margin:0 0 20px;text-align:center;font-family:'Assistant',sans-serif">דרכים שונות ליצירת קשר</h3>
+      <div class="contact-grid">
+        <div class="contact-card">
+            <p class="contact-method-label">להשאיר פרטים ואחזור אליך</p>
+          <form id="contactForm" onsubmit="handleSubmit(event)" novalidate="">
+            <div class="form-group">
+              <label class="form-label" for="inp-name" style="text-align:right">שם <span style="color:var(--warm)">*</span></label>
+              <input class="form-input" type="text" name="name" placeholder="השם שלך" id="inp-name" oninput="validateField('name')" onblur="touchField('name')">
+              <p class="form-error" role="alert" id="err-name"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-phone" style="text-align:right">טלפון <span style="color:var(--warm)">*</span></label>
+              <input class="form-input" type="tel" name="phone" placeholder="מספר הטלפון שלך" id="inp-phone" style="direction:rtl" oninput="validateField('phone')" onblur="touchField('phone')">
+              <p class="form-error" role="alert" id="err-phone"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-time" style="text-align:right">באיזו שעה נוח לך לדבר?</label>
+              <input class="form-input" type="text" name="preferred_time" placeholder="למשל: בבוקר, או אחרי 17:00" id="inp-time">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-email" style="text-align:right">אימייל</label>
+              <input class="form-input" type="email" name="email" placeholder="כתובת המייל שלך" id="inp-email" oninput="validateField('email')" onblur="touchField('email')">
+              <p class="form-error" role="alert" id="err-email"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inp-message" style="text-align:right">הודעה</label>
+              <textarea class="form-input form-textarea" name="message" placeholder="במה אוכל לעזור?" id="inp-message" rows="4"></textarea>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:4px">
+              <input type="checkbox" name="consent" id="inp-consent" onchange="validateConsent()" style="margin-top:4px;flex-shrink:0;accent-color:var(--sage);width:16px;height:16px">
+              <label for="inp-consent" style="font-size:13px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
+                אני מסכים/ה למדיניות הפרטיות ומאשר/ת קבלת עדכונים מקצועיים. <a href="#legal" style="color:var(--sage);text-decoration:underline;cursor:pointer">קרא/י תקנון</a>
+              </label>
+            </div>
+            <p class="form-error" role="alert" id="err-consent" style="margin:0 0 10px"></p>
+            <button type="submit" class="btn-submit" id="submitBtn">שליחה</button>
+            <p id="sendError" style="color:#C0392B;font-size:13px;text-align:center;font-family:'Assistant',sans-serif;margin:8px 0 0;display:none"></p>
+          </form>
+          <div class="success-box" id="successBox">
+            <div class="success-icon">✓</div>
+            <h3>ההודעה נשלחה, תודה!</h3>
+            <p>אחזור אליך בהקדם.</p>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:20px">
+          <div class="contact-card">
+            <p class="contact-method-label">שיחת הכרות קצרה ללא עלות</p>
+            <a href="https://calendly.com/dorziv/checkin" target="_blank" rel="noopener noreferrer" class="btn-calendly">לשריין זמן ביומן</a>
+          </div>
+          <div class="contact-card">
+            <p class="contact-method-label">לשלוח אליי הודעת ווטסאפ</p>
+            <a href="https://wa.me/972508451920?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%93%D7%95%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%95%D7%93%20%D7%A2%D7%9C%20%D7%94%D7%98%D7%99%D7%A4%D7%95%D7%9C" target="_blank" rel="noopener noreferrer" class="btn-wa">לחץ כאן</a>
+          </div>
+          <div class="contact-card" style="padding:20px 32px">
+            <p class="contact-method-label">לשיחה טלפונית</p>
+            <p style="font-size:20px;font-weight:700;color:var(--green);margin:0 0 16px;direction:ltr;text-align:center;font-family:'Assistant',sans-serif">050-845-1920</p>
+            <a href="tel:+972508451920" class="btn-map" style="display:inline-block">התקשרו</a>
+          </div>
+          <div class="contact-card">
+            <p class="location-label">פרטי מיקום</p>
+            <p class="location-text" style="text-align:right">תל אביב (מרכז העיר), פרדס חנה (מרכז העיר), אונליין</p>
+          </div>
+        </div>
+      </div>
+      <p style="text-align:center;font-size:15px;color:var(--textMid);margin:28px 0 0;font-family:'Assistant',sans-serif">יש שאלות לפני שפונים? <a href="#faq" style="color:var(--sage);font-weight:600;text-decoration:underline">שאלות נפוצות</a></p>
+    </div>
+  <!--/PR--></div>
   </div>
-  <footer><p id="footerText6"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink6"></button></footer>
-</div>
+  <footer><p id="footerText6"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink6"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 7: ACCESSIBILITY -->
-<div class="view" id="view-7">
+<section class="view" id="accessibility">
   <div class="section">
-    <div class="section-inner" id="accessibilityInner"></div>
+    <div class="section-inner" id="accessibilityInner"><!--PR-->
+    <h2 class="sec-h2" style="text-align:right">נגישות במרחב הטיפולי</h2>
+    <div style="margin-bottom:24px;background:rgba(74,110,122,0.10);border:1.5px solid var(--warm);border-radius:14px;padding:18px 24px"><p style="margin:0;font-size:15px;line-height:1.65;color:var(--green);font-family:'Assistant',sans-serif;text-align:right">עמוד זה נמצא בעדכון, מכיוון שהקליניקה עוברת לתל אביב ולפרדס חנה. הפרטים יעודכנו בקרוב. בינתיים, לשאלות בנוגע להנגשה ניתן ליצור איתי קשר ישירות.</p></div>
+    <div class="accessibility-box">
+      <h3 class="accessibility-h3" style="text-align:right">אפשרות למפגשים מרחוק <span style="text-decoration:underline"></span></h3>
+      <p class="accessibility-p" style="text-align:right">עבור אנשים המתמודדים עם מגבלות ניידות, קשיי נסיעה, או עבור מי שמתגוררים במרחק - ניתן לקיים את התהליך הטיפולי באופן מלא באונליין.</p>
+      <p class="accessibility-p" style="text-align:right">כדי לאפשר מפגשים מרחוק נדרש מחשב עם מצלמה וחיבור אינטרנט תקין ויציב, לצד סביבה שקטה, נעימה ובטוחה שבה ניתן לדבר ולנוע בחופשיות ללא הפרעה.</p>
+    </div>
+    <div class="accessibility-special">
+      <p style="text-align:right">אם קיימות מוגבלויות ראייה, שמיעה, סנסוריות או צרכים מיוחדים אחרים שלא צוינו כאן, נא לכתוב זאת בפנייה על מנת שנוכל להתאים את אופי המפגש והמרחב עבורך.</p>
+    </div>
+  <!--/PR--></div>
   </div>
-  <footer><p id="footerText7"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink7"></button></footer>
-</div>
+  <footer><p id="footerText7"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink7"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 
 <!-- VIEW 8: LEGAL -->
-<div class="view" id="view-8">
+<section class="view" id="legal">
   <div class="section">
-    <div class="section-inner" id="legalInner" style="max-width:760px;margin:0 auto"></div>
+    <div class="section-inner" id="legalInner" style="max-width:760px;margin:0 auto"><!--PR--><h2 class="sec-h2" style="text-align:right">תקנון, תנאי שימוש ומדיניות האתר</h2><p>ברוכים הבאים לאתר של דור זיו - קליניקה לפסיכותרפיה בגישת ביוסינתזה (להלן: "האתר"). האתר מנוהל על ידי דור זיו (להלן: "הנהלת האתר" או "המטפל"). השימוש באתר, בתכניו ובשירותים המוצעים בו, כפוף לתנאי השימוש המפורטים להלן. גלישה באתר ו/או השארת פרטים מהווים את הסכמתך לתנאים אלו.</p>
+<h3>1. פטור מאחריות מקצועית ורפואית</h3>
+<p><strong>מידע בלבד:</strong> התכנים, המאמרים והמידע המופיעים באתר נועדו להעשרה ולמתן מידע כללי בלבד. הם אינם מהווים בשום אופן תחליף לייעוץ פסיכולוגי, פסיכיאטרי, רפואי או מקצועי מכל סוג שהוא.</p>
+<p><strong>היעדר יחסי מטפל-מטופל:</strong> קריאת התכנים באתר או יצירת קשר ראשוני דרך טופס צור קשר אינם יוצרים יחסי מטפל-מטופל. יחסים אלו ייווצרו אך ורק לאחר פגישה אישית, תיאום ציפיות וחתימה על הסכם טיפולי.</p>
+<p><strong>מצבי חירום:</strong> האתר אינו נותן מענה למצבי חירום. במקרה של מצוקה חריפה או מצב חירום, יש לפנות באופן מיידי לחדר מיון, לרופא המטפל או למוקדי החירום המקובלים.</p>
+<p><strong>אחריות אישית:</strong> ההסתמכות על המידע המופיע באתר היא על אחריות המשתמש בלבד.</p>
+<h3>2. קניין רוחני</h3>
+<p>כל זכויות היוצרים והקניין הרוחני באתר - לרבות טקסטים, מאמרים, עיצובים, והתכנים המילוליים - שייכים בלעדית לדור זיו (או לבעלי הזכויות המקוריים שצוטטו כדין). אין להעתיק, לשכפל, להפיץ או לעשות כל שימוש מסחרי בתכנים אלו ללא קבלת אישור מראש ובכתב.</p>
+<h3>3. מדיניות פרטיות ועוגיות</h3>
+<p><strong>איסוף מידע וסודיות:</strong> בעת השארת פרטים בטופס יצירת הקשר באתר, המידע נשמר אך ורק על מנת שנוכל לחזור אליך ולתת לך מענה. המידע נשמר בסודיות ואינו מועבר לשימוש שיווקי של צד שלישי. הטופס מופעל באמצעות שירות הטפסים Formspree, ספק חיצוני המעבד את הפרטים לצורך העברתם אליי. מומלץ שלא לכלול בטופס מידע רפואי או רגיש מפורט; את הפרטים האלה נוכל לברר בשיחה. ככל שנידרש לכך על פי חוק, המידע עשוי להימסר לרשויות.</p>
+<p><strong>עוגיות וצדדים שלישיים:</strong> האתר עצמו אינו משתמש בעוגיות לצורכי פרסום ממוקד. שירותים חיצוניים המשולבים באתר או המקושרים אליו, כגון אירוח האתר, קביעת פגישות באמצעות Calendly, שירות הטפסים Formspree, גופנים וכלי מדידה, עשויים להשתמש בעוגיות או בטכנולוגיות דומות בהתאם למדיניות הפרטיות שלהם.</p>
+<h3>4. חוק התקשורת (דיוור ישיר)</h3>
+<p>על ידי השארת פרטיך באתר וסימון התיבה הרלוונטית לאישור בטופס יצירת הקשר, הנך מאשר/ת להנהלת האתר לשלוח אליך הודעות, עדכונים מקצועיים או חומרים הקשורים לקליניקה באמצעות דוא"ל או WhatsApp. באפשרותך לחזור בך מהסכמתך בכל עת ולבקש את הסרתך מרשימת התפוצה על ידי שליחת הודעת החזר או פנייה ישירה.</p>
+<h3>5. הצהרת נגישות</h3>
+<p>אנו רואים חשיבות רבה במתן שירות שוויוני ונגיש לכלל חלקי האוכלוסייה, לרבות אנשים עם מוגבלויות. הושקעו מאמצים להנגיש את האתר כך שיתאים לגלישה נוחה לכולם ולשימוש בקוראי מסך.</p>
+<ul>
+<li>האתר עוצב בניגודיות צבעים נוחה לעין ובגופנים קריאים.</li>
+<li>האתר מותאם לגלישה ממחשבים שולחניים וממכשירים ניידים.</li>
+<li>שולבו תגיות ARIA ומבנה סמנטי כדי להקל על הניווט באמצעות המקלדת וקוראי מסך.</li>
+</ul>
+<p>אם נתקלת בקושי כלשהו בגלישה באתר או שיש לך הצעה לשיפור, ניתן לפנות לדור זיו בדוא"ל: dorzivbio@gmail.com</p>
+<h3>6. סמכות שיפוט</h3>
+<p>על תנאי שימוש אלו יחולו אך ורק דיני מדינת ישראל. סמכות השיפוט הבלעדית בכל עניין ומחלוקת הנוגעים לאתר זה נתונה לבתי המשפט המוסמכים בישראל.</p>
+<p><em>תאריך עדכון אחרון: דצמבר 2026</em></p><!--/PR--></div>
   </div>
-  <footer><p id="footerText8"></p><button onclick="showView(8)" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink8"></button></footer>
-</div>
+  <footer><p id="footerText8"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="#legal" style="background:none;border:none;color:rgba(250,248,245,0.4);font-size:13px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink8"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
+</section>
 </main>
 
 <script>
@@ -443,7 +788,7 @@ const content = {
     dir:'rtl', name:'דור זיו',
     navItems:['בית','הגישה','למי מתאים הטיפול?','שאלות נפוצות','מן השדה','אודותיי','קשר','נגישות'],
     langToggle:'EN', footerText:'© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה', legalLinkText:'תקנון ופרטיות',
-    home:{ subtitle:'פסיכותרפיה סומטית פסיכודינמית · תל אביב · פרדס חנה · אונליין', poemLines:'ליבי כל כך קטן,\nהוא כמעט בלתי נראה.\nכיצד יכול אתה לאכסן בתוכו צער כה רב?\n״הבט״, הוא ענה,\n״עיניך קטנות אף יותר,\nובכל זאת - הן מכילות את העולם״', poemAuthor:'- ג׳לאל א-דין רומי', btn1:'למי מתאים הטיפול?', btn2:'אודותיי', btn3:'איך מתחילים תהליך?' },
+    home:{ h1:'פסיכותרפיה בגישת ביוסינתזה · תל אביב, פרדס חנה ואונליין', intro:'אני דור זיו, פסיכותרפיסט בגישת ביוסינתזה. אני מלווה מבוגרים בתהליך שמשלב שיחה עם קשב לגוף, לנשימה ולרגש, בתקופות של משבר, מעבר או כשמשהו בחיים מבקש להשתנות.', introBtn:'לתיאום שיחת היכרות ללא עלות', subtitle:'פסיכותרפיה סומטית פסיכודינמית · תל אביב · פרדס חנה · אונליין', poemLines:'ליבי כל כך קטן,\nהוא כמעט בלתי נראה.\nכיצד יכול אתה לאכסן בתוכו צער כה רב?\n״הבט״, הוא ענה,\n״עיניך קטנות אף יותר,\nובכל זאת - הן מכילות את העולם״', poemAuthor:'- ג׳לאל א-דין רומי', btn1:'למי מתאים הטיפול?', btn2:'אודותיי', btn3:'איך מתחילים תהליך?' },
     approach:{
       title:'גישה שמחברת חיים',
       intro:'הביוסינתזה היא גוף ידע וגישה טיפולית בינלאומיים מעולם הפסיכותרפיה הגופנית שנוסדה בשנות השבעים על ידי החוקר והתרפיסט דייוויד בואדלה. משמעות השם היא אינטגרציה של חיים. נולדה מתוך תפיסה הומניסטית הרואה באדם שלם ומבקשת לחבר בין שלושת ממדי הקיום שלנו: הגופני, הרגשי והרוחני. הגישה מוכרת באיגוד האירופי לפסיכותרפיה (EAP) ופועלת תחת הסטנדרטים של האיגוד האירופי לפסיכותרפיה גופנית (EABP).\n\nהבסיס של הביוסינתזה משלב ערוצי מחקר וטיפול קלאסיים ומודרניים. היא ניזונה מפסיכותרפיית הגוף האנליטית ומשלבת עקרונות של פסיכולוגיית המעמקים, תיאוריית יחסי אובייקט ופסיכולוגיה טרנספרסונלית. בואדלה ביסס את השיטה על תהליכי ההתפתחות הראשוניים ברחם (אמבריולוגיה), מתוך הבנה שניתן לעבוד כמבוגרים על רישומים שהחלו כבר בשלבים מוקדמים אלו והתעצבו לאורך השנים.\n\nכיום, גישות וחוקרים רבים מדגישים כיצד הסומה (הגוף) משפיע ומושפע ישירות דרך נשימה, תנועה, מגע וקשר מבוסס אמון. ייחודה של הביוסינתזה בקליניקה טמון בהיותה ממוקדת במשאבים, בניית קשר מבוסס אמון ואיתור של הנתיב הפתוח עבור האדם ולא להתאימו אליה, מתוך כבוד וסקרנות למערכת שלו. אנו מניחים שמשברים ואירועי החיים הותירו בגוף דפוסים שהגנו ושמרו בעבר, אך כעת חוסמים את החיוניות והחיות. העבודה המשותפת מסייעת למערכת שלך לנוע מתוך המצוקה אל עבר כוחות טבעיים שבך. יחסים שיש בהם אמון וביטחון, המאפשרים לחוות חוויות מתקנות וחדשות מיטיבות, יכולים להביא לשינוי יציב ביומיום - מבלי לפרוץ הגנות באופן אגרסיבי, מבלי לנסות לתקן בצורה מכנית את מה שמרגיש שבור, ומבלי לפתוח פצעים בצורה מכאיבה או מציפה.',
@@ -552,7 +897,7 @@ const content = {
       sending:'שולח...',send:'שליחה',
       successTitle:'ההודעה נשלחה, תודה!',successSub:'אחזור אליך בהקדם.',
       errRequired:'שדה חובה',errConsent:'יש לאשר את המדיניות כדי לשלוח את הפרטים',errPhone:'מספר טלפון לא תקין',errEmail:'כתובת אימייל לא תקינה',
-      faqNote:'יש שאלות לפני שפונים? <a href="#faq" onclick="showView(3);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">שאלות נפוצות</a>',
+      faqNote:'יש שאלות לפני שפונים? <a href="#faq" style="color:var(--sage);font-weight:600;text-decoration:underline">שאלות נפוצות</a>',
       startText:'הצעד הראשון הוא שיחת הכרות קצרה וללא עלות. היא נועדה לשמוע מה מביא אותך, לענות על שאלות ולבדוק יחד אם הגישה מתאימה. אם נרגיש שכן, נקבע מפגש ראשון. <a href="#faq" onclick="goToFaq(&quot;הראשון&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">מה קורה במפגש הראשון?</a>',
       formTitle:'להשאיר פרטים ואחזור אליך',
       calendlyTitle:'שיחת הכרות קצרה ללא עלות',
@@ -585,7 +930,7 @@ const content = {
     dir:'ltr', name:'Dor Ziv',
     navItems:['Home','The Approach','Who Is It For?','FAQ','From the Field','About','Contact','Accessibility'],
     langToggle:'עב', footerText:'© 2026 Dor Ziv - Biosynthesis Psychotherapy', legalLinkText:'Terms & Privacy',
-    home:{ subtitle:'Somatic Psychodynamic Psychotherapy · Tel Aviv · Pardes Hanna · Online', poemLines:`My heart is so small,\nit's almost invisible.\nHow can you place such big sorrows in it?\n"Look," he answered,\n"your eyes are even smaller,\nyet they behold the world."`, poemAuthor:'- Jalal al-Din Rumi', btn1:'Who Is It For?', btn2:'About Me', btn3:'How Do We Begin?' },
+    home:{ h1:'Biosynthesis Psychotherapy · Tel Aviv, Pardes Hanna and Online', intro:'I am Dor Ziv, a psychotherapist in the Biosynthesis approach. I accompany adults in a process that combines conversation with attention to the body, the breath and emotion, in times of crisis, transition, or when something in life asks to change.', introBtn:'Book a Free Introductory Call', subtitle:'Somatic Psychodynamic Psychotherapy · Tel Aviv · Pardes Hanna · Online', poemLines:`My heart is so small,\nit's almost invisible.\nHow can you place such big sorrows in it?\n"Look," he answered,\n"your eyes are even smaller,\nyet they behold the world."`, poemAuthor:'- Jalal al-Din Rumi', btn1:'Who Is It For?', btn2:'About Me', btn3:'How Do We Begin?' },
     approach:{
       title:'A Perspective That Connects Life',
       intro:'Biosynthesis is an internationally recognized somatic psychotherapy method, founded in the 1970s by researcher and therapist David Boadella. The name means integration of life. It emerged from a humanistic vision of the human being as whole, seeking to reconnect the three dimensions of our existence: the physical, the emotional, and the spiritual. The approach has been officially recognized by the European Association for Psychotherapy (EAP) and operates under the standards of the European Association for Body Psychotherapy (EABP). The foundations of Biosynthesis draw on both classical and current streams of research and practice. It is rooted in analytic body psychotherapy and integrates principles from depth psychology, object relations theory, and transpersonal psychology. Boadella grounded the method in early developmental processes in the womb (embryology), from the understanding that as adults we can work with imprints that began in these early stages and shaped us across the years. Today, many approaches and researchers emphasize how the soma (the body) influences and is influenced directly through breath, movement, touch, and trust-based relationship. What makes Biosynthesis distinctive in clinical practice is its resource-focused orientation: building a trust-based relationship and finding the open pathway for the person - rather than fitting them to the method - with respect and curiosity toward their system. We hold that crises and life events have left patterns in the body that once protected and preserved, but now block vitality and aliveness. The shared work helps your system move from distress toward the natural strengths within you. Relationships that hold trust and safety, enabling new and corrective experiences, can bring about stable change in daily life - without breaking through defenses aggressively, without trying to mechanically fix what feels broken, and without opening wounds in a painful or overwhelming way.',
@@ -699,7 +1044,7 @@ const content = {
       successTitle:'Message sent, thank you!',successSub:'I will get back to you soon.',
       errRequired:'This field is required',errConsent:'Please confirm the policy in order to submit your details',errPhone:'Invalid phone number',errEmail:'Invalid email address',
       contactMethodsLabel:'Other ways to connect',
-      faqNote:'Questions before reaching out? <a href="#faq" onclick="showView(3);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">Frequently asked questions</a>',
+      faqNote:'Questions before reaching out? <a href="#faq" style="color:var(--sage);font-weight:600;text-decoration:underline">Frequently asked questions</a>',
       startText:'The first step is a short introductory call at no cost. It is meant to hear what brings you, answer questions, and explore together whether the approach suits you. If it feels right, we schedule a first session. <a href="#faq" onclick="goToFaq(&quot;first session&quot;);return false;" style="color:var(--sage);font-weight:600;text-decoration:underline">What happens in the first session?</a>',
       formTitle:'Leave Your Details and I Will Get Back to You',
       calendlyTitle:'Short Introductory Call, No Charge',
@@ -759,7 +1104,6 @@ function renderNav() {
   document.documentElement.dir = T.dir;
 
   el('navLogo').textContent = T.name;
-  el('navLogo').onclick = () => showView(0);
   el('langBtn').textContent = T.langToggle;
   el('langBtn').setAttribute('aria-label', lang === 'he' ? 'Switch to English' : 'החלף לעברית');
   el('mobileContactBtn').textContent = T.navItems[6];
@@ -768,14 +1112,14 @@ function renderNav() {
   el('navLinks').innerHTML = T.navItems.map((v,i) => {
     const isContact = i === 6;
     const active = currentView === i;
-    return `<button class="nav-btn${active?' active':''}${isContact?' contact-btn':''}" onclick="showView(${i})">${v}</button>`;
+    return `<a class="nav-btn${active?' active':''}${isContact?' contact-btn':''}" href="#${VIEW_HASHES[i]}"${active?' aria-current="page"':''}>${v}</a>`;
   }).join('');
 
   // mobile menu
   el('mobileMenu').innerHTML = T.navItems.map((v,i) => {
     const isContact = i === 6;
     const active = currentView === i;
-    return `<button class="mobile-btn${active?' active':''}${isContact?' contact-btn':''}" onclick="showView(${i})">${v}</button>`;
+    return `<a class="mobile-btn${active?' active':''}${isContact?' contact-btn':''}" href="#${VIEW_HASHES[i]}"${active?' aria-current="page"':''}>${v}</a>`;
   }).join('') +
   `<button class="mobile-lang-btn" onclick="toggleLang()">${T.langToggle} - ${lang==='he'?'Switch to English':'עבור לעברית'}</button>`;
 
@@ -791,6 +1135,8 @@ function renderHome() {
   const h = t().home;
   el('heroGrid').dir = t().dir;
   el('heroSubtitle').textContent = h.subtitle;
+  el('heroIntro').dir = t().dir;
+  el('heroIntro').innerHTML = `<h1>${h.h1}</h1><p>${h.intro}</p><a class="btn-hero-outline" href="#contact">${h.introBtn}</a>`;
   const poemEl = el('heroPoem');
   poemEl.style.direction = t().dir;
   poemEl.style.textAlign = isRtl() ? 'right' : 'left';
@@ -862,7 +1208,7 @@ function renderForWho() {
     ${makeQuote(fw.quote.text, fw.quote.author)}
     <div class="cta-box">
       <p>${fw.ctaText}</p>
-      <button class="btn-cta" onclick="showView(6)">${fw.ctaBtn}</button>
+      <a class="btn-cta" href="#contact">${fw.ctaBtn}</a>
     </div>
   `;
 }
@@ -958,7 +1304,7 @@ function renderContact() {
             <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:4px">
               <input type="checkbox" name="consent" id="inp-consent" onchange="validateConsent()" style="margin-top:4px;flex-shrink:0;accent-color:var(--sage);width:16px;height:16px" />
               <label for="inp-consent" style="font-size:13px;color:var(--textLight);line-height:1.5;cursor:pointer;font-family:'Assistant',sans-serif">
-                ${c.consentLbl} <span onclick="showView(8)" style="color:var(--sage);text-decoration:underline;cursor:pointer">${c.consentLink}</span>
+                ${c.consentLbl} <a href="#legal" style="color:var(--sage);text-decoration:underline;cursor:pointer">${c.consentLink}</a>
               </label>
             </div>
             <p class="form-error" role="alert" id="err-consent" style="margin:0 0 10px"></p>
@@ -1048,7 +1394,7 @@ function showView(index) {
     v.classList.remove('active');
     v.style.display = 'none';
   });
-  const next = el('view-' + index);
+  const next = el(VIEW_HASHES[index]);
   if (next) {
     next.classList.add('active');
     next.style.display = 'block';
@@ -1160,7 +1506,26 @@ async function handleSubmit(e) {
   }
 }
 
+// ── SEO (fallback: sets title/description in the rendered DOM; Base44 settings remain the primary source) ──
+const SEO = { title:'פסיכותרפיה בגישת ביוסינתזה בתל אביב ופרדס חנה | דור זיו – להיות אדם', desc:'פסיכותרפיה סומטית-פסיכודינמית למבוגרים: שיחה לצד קשב לגוף, לנשימה ולרגש. קליניקות בתל אביב ובפרדס חנה ואונליין. שיחת היכרות ללא עלות.' };
+function applySeo() {
+  try {
+    document.title = SEO.title;
+    const setMeta = (attr, key, val) => {
+      let m = document.querySelector('meta[' + attr + '="' + key + '"]');
+      if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); }
+      m.setAttribute('content', val);
+    };
+    setMeta('name','description',SEO.desc);
+    setMeta('property','og:title',SEO.title);
+    setMeta('property','og:description',SEO.desc);
+    setMeta('name','twitter:title',SEO.title);
+    setMeta('name','twitter:description',SEO.desc);
+  } catch(e) {}
+}
+
 // ── INIT ──────────────────────────────────────────────────────────────────────
+applySeo();
 renderAll();
 try {
   const hi = VIEW_HASHES.indexOf(location.hash.replace('#',''));
