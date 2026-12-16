@@ -7,9 +7,6 @@ import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 // Add page imports here
 import Home from "./pages/Home";
-import Blog from "./pages/Blog";
-import BlogPostPage from "./pages/BlogPost";
-import BlogAdmin from "./pages/BlogAdmin";
 
 function WhatsAppFAB() {
   return (
@@ -72,9 +69,6 @@ const AuthenticatedApp = () => {
       <WhatsAppFAB />
       <Routes>
         <Route path="/" element={<Home />} />
-      <Route path="/blog" element={<Blog />} />
-      <Route path="/blog/:slug" element={<BlogPostPage />} />
-      <Route path="/blog-admin" element={<BlogAdmin />} />
       {/* Add your page Route elements here */}
         <Route path="*" element={<PageNotFound />} />
       </Routes>
