@@ -12,7 +12,7 @@
   <!-- Google Search Console: replace CODE_HERE and remove the comment markers to verify the site
   <meta name="google-site-verification" content="CODE_HERE">
   -->
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     * { margin:0; padding:0; box-sizing:border-box; }
     :root {
@@ -137,20 +137,31 @@
     .para-gap { display:block; height:8px; }
     .faq-answer p { padding:0 24px 24px; color:#2D3748; font-size:15px; line-height:1.7; margin:0; font-family:'Assistant',sans-serif; white-space:pre-line; }
     /* WRITINGS */
-    .writings-bg { position:relative; overflow:hidden; padding:24px 40px 80px; }
-    .writings-photo-bg { position:absolute; top:0; left:0; width:100%; height:100%; background-image:url('https://media.base44.com/images/public/6a098e797170ea9e67f23db4/0af3848d5_WhatsAppImage2026-05-04at112551.jpg'); background-size:cover; background-position:center 40%; filter:saturate(0.55) brightness(0.82) sepia(0.25) contrast(0.9); z-index:0; }
-    .writings-overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(180deg,rgba(246,244,240,0.72) 0%,rgba(243,240,233,0.78) 100%); z-index:1; }
-    .writings-content { position:relative; z-index:2; max-width:700px; margin:0 auto; }
-    .writings-nav { display:flex; align-items:center; justify-content:center; gap:16px; margin-bottom:24px; }
-    .writings-nav-btn { background:none; border:1.5px solid var(--sage); border-radius:50%; width:36px; height:36px; cursor:pointer; color:var(--sage); font-size:18px; display:flex; align-items:center; justify-content:center; transition:all 0.3s; }
-    .writings-nav-btn:disabled { opacity:0.3; cursor:not-allowed; }
-    .writings-counter { font-size:14px; color:var(--textLight); font-family:'Assistant',sans-serif; }
-    .writing-card { background:rgba(250,248,245,0.85); border-radius:4px; padding:48px 44px; box-shadow:0 2px 20px rgba(43,42,39,0.08); border-right:4px solid #B26E63; border-top:1px solid #7A8B84; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; }
-    .writing-card.scrollable { max-height:520px; overflow-y:auto; }
-    .writing-card.scrollable .writing-text { max-height:none; }
-    .writing-mark { font-size:36px; color:var(--sage); opacity:0.4; margin-bottom:12px; font-family:Georgia,serif; line-height:1; }
-    .writing-text { font-size:16px; color:#1A2228; line-height:1.95; margin:0 0 20px; font-style:italic; font-family:'Assistant',sans-serif; white-space:pre-line; font-weight:500; }
-    .writing-author { font-size:14px; color:var(--sage); font-weight:600; margin:0; font-family:'Assistant',sans-serif; }
+
+    .w-page { position:relative; padding:0 40px 80px; min-height:80vh; }
+    .w-photo { position:absolute; top:0; left:0; right:0; height:400px; background-image:url('https://media.base44.com/images/public/6a098e797170ea9e67f23db4/0af3848d5_WhatsAppImage2026-05-04at112551.jpg'); background-size:cover; background-position:center 24%; filter:saturate(0.7) sepia(0.12); -webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%); mask-image:linear-gradient(180deg,#000 45%,transparent 100%); }
+    .w-inner { position:relative; max-width:720px; margin:0 auto; padding-top:320px; }
+    .w-page.reading .w-photo { height:190px; }
+    .w-page.reading .w-inner { max-width:660px; padding-top:190px; }
+    .w-h1 { font-family:'Frank Ruhl Libre',serif; font-weight:400; font-size:clamp(30px,4.4vw,42px); line-height:1.25; color:var(--green); margin:0 0 40px; text-wrap:balance; }
+    .w-group { font-family:'Assistant',sans-serif; font-size:15px; font-weight:600; color:var(--sage); margin:40px 0 6px; }
+    .w-list { list-style:none; margin:0; padding:0; border-top:1px solid rgba(86,103,72,0.35); }
+    .w-row { width:100%; display:flex; align-items:baseline; justify-content:space-between; gap:24px; background:none; border:none; border-bottom:1px solid rgba(86,103,72,0.2); padding:15px 0; cursor:pointer; text-align:start; color:var(--text); transition:color .2s; }
+    .w-row:hover .w-t { color:var(--sage); text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:1px; }
+    .w-t { font-family:'Frank Ruhl Libre',serif; font-size:21px; line-height:1.4; }
+    .w-by { font-family:'Assistant',sans-serif; font-size:15px; color:var(--textLight); flex-shrink:0; }
+    .w-back { background:none; border:none; padding:8px 0; cursor:pointer; font-family:'Assistant',sans-serif; font-size:15px; font-weight:600; color:var(--sage); text-decoration:underline; text-underline-offset:4px; }
+    .w-title { font-family:'Frank Ruhl Libre',serif; font-weight:500; font-size:clamp(27px,4vw,34px); line-height:1.3; color:var(--green); margin:28px 0 4px; }
+    .w-poet { font-family:'Assistant',sans-serif; font-size:16px; color:var(--textLight); margin:0 0 32px; }
+    .w-text { font-family:'Frank Ruhl Libre',serif; font-size:20px; line-height:1.85; color:var(--text); white-space:pre-line; margin:0; }
+    .w-text.prose { font-size:18px; text-align:justify; }
+    .w-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+    .w-rule { display:block; height:1px; background:rgba(86,103,72,0.35); margin:36px 0; }
+    .w-foot { display:flex; justify-content:space-between; gap:24px; margin-top:56px; padding-top:18px; border-top:1px solid rgba(86,103,72,0.35); }
+    .w-foot button { background:none; border:none; padding:6px 0; cursor:pointer; text-align:start; font-family:'Frank Ruhl Libre',serif; font-size:18px; color:var(--text); max-width:46%; }
+    .w-foot button:last-child { text-align:end; }
+    .w-foot small { display:block; font-family:'Assistant',sans-serif; font-size:14px; color:var(--textLight); }
+    @media(max-width:700px){ .w-page{padding:0 24px 56px;} .w-photo{height:290px;} .w-inner{padding-top:225px;} .w-page.reading .w-photo{height:130px;} .w-page.reading .w-inner{padding-top:130px;} .w-row{flex-direction:column;align-items:flex-start;gap:2px;} .w-text{font-size:19px;} }
     /* CONTACT */
     .contact-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:32px; align-items:start; max-width:900px; margin:0 auto; }
     .contact-card { background:rgba(250,248,245,0.85); border-radius:16px; padding:36px; box-shadow:0 2px 16px rgba(43,42,39,0.07); border-bottom:3px solid var(--sage); }
@@ -211,7 +222,6 @@
       #heroBtn2{display:none!important;} #heroBtn3{display:none!important;}
       .hero-btn-contact-mobile{display:block!important;}
       .contact-grid{gap:24px;}
-      .writings-bg{padding:24px 20px 48px;}
       /* Mobile hero layout */
       .hero-actions{align-self:center !important;width:100%;padding-bottom:24px !important;} .hero-actions > div{flex-direction:column !important;align-items:center;gap:12px !important;width:100%;} .hero-actions .btn-hero-outline{min-width:220px;text-align:center;}
       .hero-inner-row{flex-direction:column !important;align-items:center !important;padding:0 16px !important;min-height:auto !important;gap:16px !important;}
@@ -261,7 +271,7 @@
 <div class="mobile-menu" id="mobileMenu"></div>
 
 <main id="mainContent">
-<!-- VIEW 0: HOME | updated 2026-12-23 12:58 -->
+<!-- VIEW 0: HOME | updated 2026-12-23 13:05 -->
 <section class="view active" id="home" style="background:url('https://raw.githubusercontent.com/dorzivdoing/Becomehumanflow/main/background1.png') center center / cover no-repeat; display:flex; flex-direction:column; min-height:100vh;">
   <div class="hero-bg">
     <div class="hero-centered" id="heroGrid" style="position:relative;z-index:1;padding-top:16px;display:flex;flex-direction:column;align-items:center;width:100%">
@@ -509,32 +519,7 @@
 
 <!-- VIEW 4: WRITINGS -->
 <section class="view" id="field">
-  <div class="writings-bg">
-    <div class="writings-photo-bg"></div>
-    <div class="writings-overlay"></div>
-    <div class="writings-content" id="writingsInner"><!--PR-->
-    <h1 style="font-size:clamp(26px,5vw,40px);font-weight:400;color:var(--green);text-align:right;margin:0 0 32px;font-family:'Assistant',sans-serif">השראה עונתית שנאספה או נכתבה</h1>
-    <div class="writings-nav">
-      <button class="writings-nav-btn" onclick="prevWriting()" aria-label="Previous" disabled="">‹</button>
-      <span class="writings-counter">1 / 13</span>
-      <button class="writings-nav-btn" onclick="nextWriting()" aria-label="Next">›</button>
-    </div>
-    <div class="writing-card">
-      <div>
-        <div class="writing-mark" style="text-align:left">"</div>
-        <p class="writing-text" style="direction:ltr;text-align:left">It's still possible to fully understand you have been always been the place where the miracle has happened:
-
-that you have been since your birth, the bread given and the wine lifted, the change witnessed and the change itself,
-that you have secretly been, all along, a goodness that can continue to be a goodness to itself.
-It's still possible in the end
-to realize why you are here
-and why you have endured,
-and why you might have suffered so much, so that in the end, you could witness love, miraculously arriving from nowhere, crossing bravely as it does, out of darkness, from that great and spacious stillness inside you, to the simple, light-filled life of being said.</p>
-      </div>
-      <p class="writing-author" style="direction:ltr;text-align:left">- David Whyte, Still Possible</p>
-    </div>
-  <!--/PR--></div>
-  </div>
+  <div class="w-page" id="wPage"><div class="w-photo"></div><div class="w-inner" id="writingsInner" tabindex="-1" style="outline:none"><!--PR--><h1 class="w-h1">השראה עונתית שנאספה או נכתבה</h1><h2 class="w-group">כתיבה שלי</h2><ul class="w-list"><li><button class="w-row" onclick="openWriting(12)"><span class="w-t" dir="auto">למה אתה לא בקשר</span><span class="w-by" dir="auto">דור זיו</span></button></li><li><button class="w-row" onclick="openWriting(11)"><span class="w-t" dir="auto">לאתר פיסות</span><span class="w-by" dir="auto">דור זיו</span></button></li><li><button class="w-row" onclick="openWriting(9)"><span class="w-t" dir="auto">כשהכפר כולו מתאבל איתך</span><span class="w-by" dir="auto">ליאת ארד ודור זיו</span></button></li></ul><h2 class="w-group">שירים בעברית</h2><ul class="w-list"><li><button class="w-row" onclick="openWriting(10)"><span class="w-t" dir="auto">אדבר איתך</span><span class="w-by" dir="auto">חווה אלברשטיין</span></button></li><li><button class="w-row" onclick="openWriting(8)"><span class="w-t" dir="auto">זהו דבר מפחיד לאהוב</span><span class="w-by" dir="auto">מיוחס לרבי חיים שטרן</span></button></li><li><button class="w-row" onclick="openWriting(7)"><span class="w-t" dir="auto">מיטתו של קולמן</span><span class="w-by" dir="auto">דיוויד וייט</span></button></li><li><button class="w-row" onclick="openWriting(6)"><span class="w-t" dir="auto">ממש כאילו חייבת להיות בי</span><span class="w-by" dir="auto">אווה קילפי</span></button></li></ul><h2 class="w-group">שירים באנגלית</h2><ul class="w-list"><li><button class="w-row" onclick="openWriting(0)"><span class="w-t" dir="auto">Still Possible</span><span class="w-by" dir="auto">David Whyte</span></button></li><li><button class="w-row" onclick="openWriting(4)"><span class="w-t" dir="auto">The Well of Grief</span><span class="w-by" dir="auto">David Whyte</span></button></li><li><button class="w-row" onclick="openWriting(3)"><span class="w-t" dir="auto">Heartbreak, Consolations</span><span class="w-by" dir="auto">David Whyte</span></button></li><li><button class="w-row" onclick="openWriting(1)"><span class="w-t" dir="auto">Traveling Light</span><span class="w-by" dir="auto">David Wagoner</span></button></li><li><button class="w-row" onclick="openWriting(5)"><span class="w-t" dir="auto">Finally on my way to yes</span><span class="w-by" dir="auto">Pesha Gertler</span></button></li><li><button class="w-row" onclick="openWriting(2)"><span class="w-t" dir="auto">I'd rather be whole than be good</span><span class="w-by" dir="auto">Carl Jung</span></button></li></ul><!--/PR--></div></div>
   <footer><p id="footerText4"><!--PR-->© 2026 דור זיו - פסיכותרפיה בגישת ביוסינתזה<!--/PR--></p><a href="/terms" style="background:none;border:none;color:rgba(250,248,245,0.88);font-size:14px;cursor:pointer;font-family:'Assistant',sans-serif;text-decoration:underline;margin-right:16px;padding:0" id="legalLink4"><!--PR-->תקנון ופרטיות<!--/PR--></a></footer>
 </section>
 
@@ -1129,7 +1114,6 @@ const content = {
 let currentView = 0;
 let currentNoindex = false;
 let lang = 'he';
-let writingIndex = 0;
 let menuOpen = false;
 let formErrors = {};
 let formTouched = {};
@@ -1284,25 +1268,36 @@ function renderFAQ() {
   `;
 }
 
+const W_META = {
+  0:['Still Possible','David Whyte',1], 1:['Traveling Light','David Wagoner',1], 2:["I'd rather be whole than be good",'Carl Jung',0], 3:['Heartbreak, Consolations','David Whyte',1], 4:['The Well of Grief','David Whyte',1], 5:['Finally on my way to yes','Pesha Gertler',0],
+  6:['ממש כאילו חייבת להיות בי','אווה קילפי',0,'תרגום רמי סערי'], 7:['מיטתו של קולמן','דיוויד וייט',1,'בתים מתוך השיר'], 8:['זהו דבר מפחיד לאהוב','מיוחס לרבי חיים שטרן',0,'מתוך ׳בקצה תהום הצער׳ של פרנסיס וולר, בתרגום רוני גרוס'],
+  9:['כשהכפר כולו מתאבל איתך','ליאת ארד ודור זיו',1], 10:['אדבר איתך','חווה אלברשטיין',1], 11:['לאתר פיסות','דור זיו',0], 12:['למה אתה לא בקשר','דור זיו',1]
+};
+const W_GROUPS = [{he:'כתיבה שלי',en:'My writing',ids:[12,11,9]},{he:'שירים בעברית',en:'In Hebrew',ids:[10,8,7,6]},{he:'שירים באנגלית',en:'In English',ids:[0,4,3,1,5,2]}];
+const W_ORDER = W_GROUPS.flatMap(g=>g.ids);
+let wOpen = null;
+function openWriting(i) {
+  wOpen = i;
+  try { history.pushState(i===null ? null : {w:i}, '', location.pathname); } catch(e) {}
+  renderWritings();
+  window.scrollTo(0,0);
+  el('writingsInner').focus({preventScroll:true});
+}
 function renderWritings() {
-  const w = t().writings;
-  const total = writings.length;
-  const cur = writings[writingIndex];
-  el('writingsInner').innerHTML = `
-    <h1 style="font-size:clamp(26px,5vw,40px);font-weight:400;color:var(--green);text-align:${isRtl()?'right':'left'};margin:0 0 32px;font-family:'Assistant',sans-serif">${w.title}</h1>
-    <div class="writings-nav">
-      <button class="writings-nav-btn" onclick="prevWriting()" aria-label="Previous" ${writingIndex===0?'disabled':''}>&#8249;</button>
-      <span class="writings-counter">${writingIndex+1} / ${total}</span>
-      <button class="writings-nav-btn" onclick="nextWriting()" aria-label="Next" ${writingIndex===total-1?'disabled':''}>&#8250;</button>
-    </div>
-    <div class="writing-card${writings[writingIndex].scrollable ? ' scrollable' : ''}">
-      <div>
-        <div class="writing-mark" style="text-align:${cur.rtl?'right':'left'}">"</div>
-        <p class="writing-text" style="direction:${cur.rtl?'rtl':'ltr'};text-align:${cur.rtl?'right':'left'}">${cur.text}</p>
-      </div>
-      <p class="writing-author" style="direction:${cur.rtl?'rtl':'ltr'};text-align:${cur.rtl?'right':'left'}">- ${cur.author}</p>
-    </div>
-  `;
+  const L = lang==='en' ? {all:'All writings',prev:'Previous',next:'Next'} : {all:'לכל הכתבים',prev:'הקודם',next:'הבא'};
+  el('wPage').className = 'w-page' + (wOpen===null?'':' reading');
+  el('writingsInner').dir = t().dir;
+  if (wOpen===null) {
+    el('writingsInner').innerHTML = `<h1 class="w-h1">${t().writings.title}</h1>` + W_GROUPS.map(g=>`<h2 class="w-group">${g[lang]||g.he}</h2><ul class="w-list">${g.ids.map(i=>`<li><button class="w-row" onclick="openWriting(${i})"><span class="w-t" dir="auto">${W_META[i][0]}</span><span class="w-by" dir="auto">${W_META[i][1]}</span></button></li>`).join('')}</ul>`).join('');
+    return;
+  }
+  const c = writings[wOpen], m = W_META[wOpen], p = W_ORDER.indexOf(wOpen), pv = W_ORDER[p-1], nx = W_ORDER[p+1];
+  let txt = c.text; if (wOpen===12 || wOpen===9) txt = txt.replace(/^.*\n\n/,'');
+  txt = txt.replace(/\n*─{5,}\n*/g,'<span class="w-rule"></span>');
+  const cr = `${m[1]}${m[3]?' · '+m[3]:''}`;
+  el('writingsInner').innerHTML = `<button class="w-back" onclick="openWriting(null)">${L.all}</button>
+    <article dir="${c.rtl?'rtl':'ltr'}">${m[2]?`<h1 class="w-title">${m[0]}</h1><p class="w-poet">${cr}</p>`:`<h1 class="w-sr">${m[0]}</h1><div style="height:36px"></div>`}<div class="w-text${c.scrollable?' prose':''}">${txt}</div>${m[2]?'':`<p class="w-poet" style="margin:28px 0 0">${cr}</p>`}</article>
+    <div class="w-foot">${pv===undefined?'<span></span>':`<button onclick="openWriting(${pv})"><small>${L.prev}</small><span dir="auto">${W_META[pv][0]}</span></button>`}${nx===undefined?'<span></span>':`<button onclick="openWriting(${nx})"><small>${L.next}</small><span dir="auto">${W_META[nx][0]}</span></button>`}</div>`;
 }
 
 function renderAbout() {
@@ -1463,6 +1458,12 @@ function showView(index, mode, noindex) {
     next.style.display = 'block';
   }
   currentView = index;
+  if (VIEW_PATHS[index]==='/writings') {
+    const st = mode==='none' && history.state && writings[history.state.w] ? history.state.w : null;
+    if (mode!=='none' && wOpen!==null && normPath(location.pathname)==='/writings') { try { history.pushState(null,'',location.pathname); } catch(e) {} }
+    wOpen = st;
+    renderWritings();
+  }
   try { const pth=VIEW_PATHS[index]; if (mode!=='none' && normPath(location.pathname)!==pth) history[mode==='replace'?'replaceState':'pushState'](null,'',pth); } catch(e) {}
   currentNoindex = noindex===true;
   updateSeo(index, currentNoindex);
@@ -1495,7 +1496,6 @@ function toggleMenu() {
 
 function toggleLang() {
   lang = lang === 'he' ? 'en' : 'he';
-  writingIndex = 0;
   formErrors = {}; formTouched = {};
   renderAll();
   document.documentElement.dir = t().dir;
@@ -1524,8 +1524,6 @@ function toggleFaq(i) {
   if (!isOpen) item.classList.add('open');
 }
 
-function prevWriting() { if (writingIndex > 0) { writingIndex--; renderWritings(); } }
-function nextWriting() { if (writingIndex < writings.length - 1) { writingIndex++; renderWritings(); } }
 
 // ── FORM ─────────────────────────────────────────────────────────────────────
 function validateField(key) {
